@@ -31,12 +31,48 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 18.06
 
+* Requires NVDA 2018.2.
 * Various fixes included in this add-on are now part of NVDA. These include no more announcement of "unknown" when opening quick link menu (Windows+X), announcing notifications from newer apps releases and so on.
 * In Windows 10 Redstone 5 builds with Sets enabled, when switching between Sets tabs, NvDA will announce name and position of the tab you are switching to.
 * NVDA will no longer announce Start menu size text when changing screen resolutions or orientation.
 * NVDA will announce various dialogs as "dialog".
 * Calculator: NVDA will announce unit conversion values in recent Calculator releases.
 * Microsoft Edge: NVDA will announce more notifications, including Reading View availability.
+
+## Version 18.05
+
+* When opening, closing, or switching between virtual desktops, NVDA will announce current desktop ID (desktop 2, for example).
+* When opening a new Sets tab (Redstone 5) and search for items in the embedded Cortana search box, NVDA will announce suggestions and let you navigate context menus for certain items.
+* Modern keyboard: In Windows 10 Version 1803, with hardware keyboard input suggestion turned on and if NVDA is set to announce all candidates via input composition settings dialog/panel, NVDA will announce the first suggestion as you type.
+* Modern keyboard: Resolved a major problem where NVDA may play error sounds when trying to start dictating text (Windows+H) on recent Windows 10 releases.
+* Modern keyboard: Added support for redesigned emoji panel and announcing paste candidates for cloud clipboard in Redstone 5.
+
+## Version 18.04 (Spring Creators/April 2018 Update)
+
+* Added tracking support for UIA drag events, including drag start, drag cancel, and drag complete, as well as tooltip opened UIA event.
+* Tooltips from Edge and universal apps will be recognized and announced.
+* NVDA will not announce notifications (powered by UIA notification event) from background apps.
+* NVDA will no longer announce "unknown" when opening quick link menu (Windows+X).
+* On build 17627 and later, when opening a new Sets tab (Control+Windows+T), NVDA will announce search results when searching for things in the embedded Cortana window.
+* Feedback hub: In recent app releases, if running NVDA 2018.1 or later, NVDA will no longer announce feedback categories twice.
+* Settings: Resolves more issues with audio volume progress beep in Settings/System/Sound in Version 1803.
+* Windows Store: Product update announcements on recent releases (11801 and later) are more reliable.
+
+## Version 18.03 (Thunderbolt)
+
+* Initial support for Windows 10 Version 1803.
+* Restored compatibility with NVDA 2017.4.
+* NVDA will now track UIA notification event introduced in Version 1709 (Fall Creators Update). This allows NVDA to announce notifications in apps such as Microsoft Edge, Microsoft Store, Calculator, Alarms and Clock and others. With debug logging enabled, NVDA will output debug information about this event to the log.
+* Added support for IUIAutomation4 and IUIAutomation5 interfaces (works properly with NVDA 2018.1 or later).
+* Calculator: Resolved double-speaking issue when announcing calculation results ion some areas.
+
+## Version 18.02
+
+* Resolved a critical issue with add-on update feature with NVDA next snapshots running.
+* UIA notification event (introduced in Version 1709) is tracked and a debug tone will be heard if NVDA is restarted with debug logging enabled.
+* Added a workaround in recent versions of Calculator and Skype where new information isn't announced (such as calculation results or new chat messages).
+* Modern keyboard: In post-1709 builds (past 16299), when emoji panel opens, NVDA will announce first selected emoji.
+* Settings: More status messages are announced.
 
 ## Version 18.01
 
@@ -68,6 +104,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 17.08 (Windows 10 Birthday Edition)
 
+* Initial support for Windows 10 Version 1709.
 * In Windows 10 App Essentials dialog, when changing update channels, if the previous channel was stable and then switched to development branch, a warning message will be presented when closing the dialog. Be sure to read the message and choose carefully, as development builds sometimes include features that could break on some systems.
 * In recent Fall Creators Update preview builds, when Action Center has no notifications and if you press Tab to move between items, you'll find that it won't work. A temporary workaround is now part of this add-on to restore this functionality until Microsoft comes up with a fix.
 * In Windows 10 Fall Creators Update preview build 16251 and later, NVDA will no longer play error tones or appear to do nothing when pressing Tab from Wi-Fi network connections window in Settings app.
@@ -152,9 +189,9 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 16.11
 
+* Settings: NVDA will no longer play error tones or not say things when announcing certain information from Settings/Update and Security/Windows Update.
 * Skype Preview: You can use Alt+number row keys to locate (and move to) contacts list (1), conversations (2) or chat edit field (3). NVDA will warn you if it cannot find these elements, and you need to select the correct tab (radio button) in order to move to the desired part of Skype Preview.
 * Skype Preview: Settings combo box labels are now announced (seen in November 2016 release).
-* Settings: NVDA will no longer play error tones or not say things when announcing certain information from Settings/Update and Security/Windows Update.
 * Windows Store: Support for November 2016 version of Windows Store.
 
 ## Version 16.10
