@@ -21,9 +21,12 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 * Requires Windows 10 Version 1709 or later.
 * Added UIA active text position change event (Redstone 5) to list of events to be tracked in debug mode.
 * NVDA will play a tone and log a message when encountering a dialog (through use of IsDialog property (Redstone 5) or after consulting a list of known dialog class names).
+* NVDA will recognize alert text in various apps and announce them via live region changed event. This includes aria-role=alert element in Microsoft Edge and other apps.
+* Calculator. Calculation results are no longer treated as headings.
 * Modern keyboard: Reduced unnecessary verbosity when working with modern keyboard and its features. These include no longer announcing "Microsoft Candidate UI" when opening hardware keyboard input suggestions and staying silent when certain touch keyboard keys raise name change event on some systems.
+* Modern keyboard: in build 17704 and later, reduced verbosity when browsing emojis.
 * Settings: More messages about Windows Update status are announced, especially if Windows Update encounters errors.
-* Settings: in Version 1803 and later, headings are announced when using object navigaiton to review screen content.
+* Settings: in Version 1803 and later, headings are announced when using object navigation to review screen content.
 * Settings: in Settings/Update and Security/Recovery/Reset, initial progress messages and content changes are announced.
 
 ## Version 18.06
@@ -38,10 +41,106 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 ## Version 18.01
 
 * Requires Windows 10 Version 1703 or later.
+* Calculator: In various parts of Calculator (such as unit converter), NVDA will now announce results as soon as values are entered.
+* Modern keyboard: Fixed double speaking of hardware input suggestions in build 17063.
+* Settings: More information (especially information pertaining to updates in build 17063) are announced.
+
+## Version 17.12
+
+* Modern keyboard: Added support for announcing hardware keyboard input suggestions in build 17040 and later.
+* Settings: In build 17035 and later, volume progress bar beeps are no longer heard.
+
+## Version 17.11
+
+* Fixed conflict with accelerator key for Windows 10 App Essentials dialog with that of Windows 10 OCR dialog introduced in NVDA 2017.4 snapshots.
+* Skype: Improved message announcements.
+
+## Version 17.10 (Fall Creators Update)
+
+* In more recent Windows Insider Preview builds, feature update entries are properly recognized in Settings/Update and Security/Windows Update/update history.
+* Modern keyboard: When looking up emojis via emoji panel, NVDA will announce emoji categories when moving to different emoji categories.
+
+## Version 17.09 (Second Anniversary)
+
+* Requires NVDA 2017.3.
+* The workaround in place for tab key issue in Action Center for recent Fall Creators Update is gone, as Windows itself provides a fix.
+* Windows Store: In latest update (version 11708), content download progress is once again reported.
+
+## Version 17.08 (Windows 10 Birthday Edition)
+
+* In Windows 10 App Essentials dialog, when changing update channels, if the previous channel was stable and then switched to development branch, a warning message will be presented when closing the dialog. Be sure to read the message and choose carefully, as development builds sometimes include features that could break on some systems.
+* In recent Fall Creators Update preview builds, when Action Center has no notifications and if you press Tab to move between items, you'll find that it won't work. A temporary workaround is now part of this add-on to restore this functionality until Microsoft comes up with a fix.
+* In Windows 10 Fall Creators Update preview build 16251 and later, NVDA will no longer play error tones or appear to do nothing when pressing Tab from Wi-Fi network connections window in Settings app.
+* Calculator: NVDA will announce live region changes when appropriate. This is done when the app is in converter mode, especially unit and currency conversion.
+* Skype: In recent releases, NVDA may not announce chat messages or play error tones when you press Control+NVDA+number row. This has been corrected.
 
 ## Version 17.07
 
 * Requires Windows 10 Version 1607 or later.
+* When tracking live region change events, the debug information will say "liveRegionChange" to align with work being done by NV Access to support live region change event everywhere.
+* Added tracking information for element selected and window opened events, the latter used to help NV Access troubleshoot toast announcement problem.
+* Alerts in Edge and other applications that uses live region change event is announced. In some cases, this may result in double-speaking.
+* A new "development pilot" channel (hidden) is introduced, designed for people using NVDA and Windows 10 App Essentials development snapshots. The code in this channel removes legacy code and is designed to respond to changes made in NVDA master or next snapshots.
+* In Version 1703 and later, toasts will no longer be announced multiple times.
+* When pressing Windows+G to open Game Bar, NVDA will announce appearance of this window. Due to technical limitations, NVDA cannot interact with Game Bar.
+* Refinements to emoji panel support in Fall Creators Update. Specifically, emoji panel support is now contained in an app module instead of being part of the WinTenObjects global plugin.
+
+## Version 17.06
+
+* Requires NVDA 2017.2.
+* Certain workarounds are deprecated as NVDA itself will include them. These include announcing value changes for some combo boxes in Settings app. The workarounds that were part of the add-on will be removed once a stable version of NVDA that includes them is released.
+* UIA system alert events are now tracked.
+* Various tweaks to search field detection and handling in more apps.
+* In Settings and other apps where search suggestions are viewable, when you move through search suggestions, braille will show suggestions themselves instead of showing the edit field content. Note that this does not work on Start menu at the moment.
+* Initial support for floating Emoji input panel in Windows 10 build 16215 or later (for best results, use Windows OneCore speech synthesizer).
+* In People app or when looking up contacts in My People (Redstone 3), NVDA will play suggestion sounds when contact suggestions appear.
+* Calculator: When Escape is pressed to clear the results window, NVDA will announce "display is 0".
+* Mail: Added support for recent versions of Mail app due to executable file being renamed.
+* Mail: In Mail app, when writing a message, using at mentions (@) results in a list of contact suggestions appearing. NVDA will detect this and play suggestions sounds.
+* Microsoft Edge: Alerts on websites such as YouTube are now announced.
+* Settings: Windows Update download status is now announced in Windows 10 build 16215 or later.
+* Skype: Various issues when using Skype with braille displays fixed, including inability to read items in message history.
+* Skype: You can now press NVDA+D from message history to read details about a message such as channel, sent date and time and so on.
+* Skype: You can now use Skype commands while using My People.
+
+## Version 17.05
+
+* A new set of suggestions sounds were added, replacing the previous sounds set.
+* Laid the foundation to support wxPython 4.
+* Windows store: Fixed errors seen in Windows Store app where download progress wasn't announced.
+* Settings: In Version 1607 (build 14393) and later, update titles in Settings/Update and Security/Windows Update/Update history is now announced.
+
+## Version 17.04 (Creativity Edition)
+
+* Skype: Keyboard shortcuts has changed in order to avoid conflicts with commands introduced in March 2017 update. The new commands are: Alt+1 for conversations, Alt+2 for contacts, Alt+3 for bots, and Alt+4 to go to chat edit field if visible (the last command works if the add-on is installed).
+
+## Version 17.03
+
+* Initial support for Windows 10 Version 1703.
+* Improved update download and installation experience: no longer need to respond to a browser window, and no more installation prompts.
+* Improved support for newer style time picker controls found in Creators Update and February 2017 update to Alarms and Clock app.
+* When viewing results from Start search box, NVDA will no longer announce items twice.
+* Removed app modules for Bank of America, TeamViewer Touch, Twitter, and Windows Defender Security Center.
+* Thanks to work from Microsoft, Windows Defender Security Center workaround is no longer required. Consequently, the app module for this app has been removed.
+* Maps: When street view is active and "use keyboard" option is enabled, NVDA will announce street addresses as you use arrow keys to navigate a map.
+* Microsoft Edge: In Version 1703, NVDA will no longer announce "WebRuntime Content View" when moving to another site.
+* Settings: Added labels for certain combo boxes, Bluetooth passcode field in Devices/Bluetooth (Devices/Bluetooth and other devices in Creators Update) and Game Bar key assignment grid (Gaming/Game Bar in Creators Update).
+* Settings: New values are now announced for certain combo boxes.
+
+## Version 17.02
+
+* Requires NVDA 2016.4 or later.
+* Added ability to check for add-on updates (automatic or manual) via the new Windows 10 App Essentials dialog found in NvDA Preferences menu. By default, stable and development versions will check for new updates automatically on a weekly or daily basis, respectively.
+* NVDA can announce suggestion count when performing a search in majority of cases. This option is controlled by "Report object position information" in Object presentation dialog.
+* Added support for Windows Defender Security Center in build 15007 or later. Windows Defender in build 14986 is also supported.
+* Mail: When reviewing items in messages list, you can now use table navigation commands to review message headers.
+* Skype Preview: NVDA will no longer announce "Skype Message" when reviewing messages for majority of cases.
+* Windows Store: When downloading content such as apps and movies, NVDA will announce product name and download progress.
+
+## Version 17.01
+
+* Settings: Settings groups are recognized when using object navigation to navigate between controls.
+* Windows Store: Appearance of search suggestions are announced.
 
 ## Version 16.12
 
