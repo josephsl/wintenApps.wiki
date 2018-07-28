@@ -16,7 +16,7 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
-## Version 18.08
+## Version 18.08 (Happy Third Birthday, Windows 10)
 
 * Added support for IUIAutomation6 interface (works properly with NVDA 2018.3 or later).
 * IN Windows 10 Redstone 5, improved NVDA's responsiveness in some situations by using features introduced in IUIAutomation6, particularly when switching apps while a long-running task is running in the background.
