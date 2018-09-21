@@ -12,9 +12,22 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 * Windows 10 Version 1703 (build 15063): March 2017-June 2018
 * Windows 10 Version 1709 (build 16299): August 2017-present
 * Windows 10 Version 1803 (build 17134): March 2018-present
-* Windows 10 Redstone 5: under development
+* Windows 10 Version 1809: September 2018-present
+* Windows 10 Version 19H1: under development
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
+
+## Version 18.10
+
+* NVDA 2018.3 is required.
+* If Add-on Updater add-on is installed, that add-on will check for Windows 10 App Essentials updates.
+* Default update check interval has changed to weekly checks for both stable and development releases. This is applicable if the add-on itself checks for updates.
+* NVDA no longer plays a beep when encountering dialogs.
+
+## Version 18.09
+
+* Initial support for Windows 10 Version 1809.
+* Add-on update channel selection is no longer possible in preparation for allowing Add-on Updater (proof of concept) and NVDA to check for add-on updates in the future. To switch channels, visit NVDA Community Add-ons website, go to "Windows 10 App Essentials", and download appropriate version.
 
 ## Version 18.08 (Happy Third Birthday, Windows 10)
 
