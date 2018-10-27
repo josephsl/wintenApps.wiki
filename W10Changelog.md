@@ -17,6 +17,20 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 18.11
+
+* Backported UIA performance enhancement fix from NVDA 2018.4 for users using earlier NVDA releases.
+* UIA item status property event is now tracked.
+* Action center: Brightness quick action is now a button instead of a toggle button.
+* Action center: various status changes such as Focus Assist and Brightness will be reported.
+* Mail: because using table navigation keys to navigate between message rows is not supported, NVDA will advise users of this limitation.
+* Microsoft Edge: text auto-complete will be tracked and announced in address omnibar.
+* Modern keyboard: when opening clipboard history (Windows+V in Version 1809) for the first time, NVDA will now announce current clipboard status.
+* Modern keyboard: NVDA will no longer play error tones or do nothing when closing emoji panel in more recent Insider Preview builds.
+* Modern keyboard: in build 18262 and later (19H1), when emoji panel opens to People category, NVDA will announce first selected emoji instead of selected skin tone modifier to reduce verbosity.
+* Settings: in build 18267 and later (19H1), added labels for radio buttons for Search Indexer found in Cortana (Search)/Search Windows page.
+* Settings: progress of Disk Cleanup widget found in Settings/System/Storage/Storage sense/Free up space now page will be announced.
+
 ## Version 18.10
 
 * NVDA 2018.3 is required.
