@@ -10,7 +10,7 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 * Windows 10 Version 1511 (build 10586): December 2015-June 2017
 * Windows 10 Version 1607 (build 14393): July 2016-December 2017
 * Windows 10 Version 1703 (build 15063): March 2017-June 2018
-* Windows 10 Version 1709 (build 16299): August 2017-December 2018
+* Windows 10 Version 1709 (build 16299): August 2017-February 2019
 * Windows 10 Version 1803 (build 17134): March 2018-present
 * Windows 10 Version 1809 (build 17763): September 2018-present
 * Windows 10 Version 19H1: under development
@@ -19,7 +19,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 18.11
 
-* Backported UIA performance enhancement fix from NVDA 2018.4 for users using earlier NVDA releases.
+* Backported UIA performance enhancement fix from NVDA 2018.4 for users using earlier NVDA releases, removed in 18.11.1 due to an issue with Google Chrome.
 * UIA item status property event is now tracked.
 * Action center: Brightness quick action is now a button instead of a toggle button.
 * Action center: various status changes such as Focus Assist and Brightness will be reported.
@@ -30,6 +30,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 * Modern keyboard: in build 18262 and later (19H1), when emoji panel opens to People category, NVDA will announce first selected emoji instead of selected skin tone modifier to reduce verbosity.
 * Settings: in build 18267 and later (19H1), added labels for radio buttons for Search Indexer found in Cortana (Search)/Search Windows page.
 * Settings: progress of Disk Cleanup widget found in Settings/System/Storage/Storage sense/Free up space now page will be announced.
+* Settings: NVDA will no longer appear to do nothing or play error tones if using object navigation commands under some circumstances.
 
 ## Version 18.10
 
