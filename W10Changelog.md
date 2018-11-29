@@ -17,6 +17,16 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 18.12
+
+* Added compatibility flags for use by future NVDA releases.
+* When updating the add-on, if the new add-on release requires a newer version of NVDA, an error message will be presented.
+* Small changes to how some messages are presented in languages other than English.
+* In build 18282 and later, NVDA will no longer announce Start menu size text.
+* Modern keyboard: NVDA will announce search results for emojis if possible.
+* Settings: various links added in build 18282 with no labels now have labels.
+* Settings: Windows Update reminder dialog is recognized as a proper dialog.
+
 ## Version 18.11
 
 * Backported UIA performance enhancement fix from NVDA 2018.4 for users using earlier NVDA releases, removed in 18.11.1 due to an issue with Google Chrome.
