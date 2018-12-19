@@ -24,6 +24,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 * Small changes to how some messages are presented in languages other than English.
 * In build 18282 and later, NVDA will no longer announce Start menu size text.
 * Modern keyboard: NVDA will announce search results for emojis if possible.
+* Modern keyboard: in build 18305 and later, NVDA will no longer do nothing when opening emoji panel or cloud clipboard paste screen.
 * Settings: various links added in build 18282 with no labels now have labels.
 * Settings: Windows Update reminder dialog is recognized as a proper dialog.
 
