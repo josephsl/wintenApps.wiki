@@ -59,7 +59,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 18.09
 
-* Initial support for Windows 10 Version 1809.
+* Initial support for Windows 10 Version 1809 (October 2018 Update).
 * Add-on update channel selection is no longer possible in preparation for allowing Add-on Updater (proof of concept) and NVDA to check for add-on updates in the future. To switch channels, visit NVDA Community Add-ons website, go to "Windows 10 App Essentials", and download appropriate version.
 
 ## Version 18.08 (Happy Third Birthday, Windows 10)
@@ -119,7 +119,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 18.03 (Thunderbolt)
 
-* Initial support for Windows 10 Version 1803.
+* Initial support for Windows 10 Version 1803 (April 2018 Update).
 * Restored compatibility with NVDA 2017.4.
 * NVDA will now track UIA notification event introduced in Version 1709 (Fall Creators Update). This allows NVDA to announce notifications in apps such as Microsoft Edge, Microsoft Store, Calculator, Alarms and Clock and others. With debug logging enabled, NVDA will output debug information about this event to the log.
 * Added support for IUIAutomation4 and IUIAutomation5 interfaces (works properly with NVDA 2018.1 or later).
@@ -163,7 +163,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 17.08 (Windows 10 Birthday Edition)
 
-* Initial support for Windows 10 Version 1709.
+* Initial support for Windows 10 Version 1709 (Fall Creators Update).
 * In Windows 10 App Essentials dialog, when changing update channels, if the previous channel was stable and then switched to development branch, a warning message will be presented when closing the dialog. Be sure to read the message and choose carefully, as development builds sometimes include features that could break on some systems.
 * In recent Fall Creators Update preview builds, when Action Center has no notifications and if you press Tab to move between items, you'll find that it won't work. A temporary workaround is now part of this add-on to restore this functionality until Microsoft comes up with a fix.
 * In Windows 10 Fall Creators Update preview build 16251 and later, NVDA will no longer play error tones or appear to do nothing when pressing Tab from Wi-Fi network connections window in Settings app.
@@ -212,7 +212,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 17.03
 
-* Initial support for Windows 10 Version 1703.
+* Initial support for Windows 10 Version 1703 (Creators Update).
 * Improved update download and installation experience: no longer need to respond to a browser window, and no more installation prompts.
 * Improved support for newer style time picker controls found in Creators Update and February 2017 update to Alarms and Clock app.
 * When viewing results from Start search box, NVDA will no longer announce items twice.
@@ -344,7 +344,7 @@ This is the first stable version of Windows 10 App Essentials add-on.
 
 This is the first testing release of Windows 10 App Essentials add-on. Although version text is shown as "15.9", it is named "15.09" in this document for consistency with future releases.
 
-* Initial public release on Windows 10 Version 1507.
+* Initial public release on Windows 10 Version 1507 (RTM).
 * Added support for modern Calculator and Insider Hub (Windows insiders only).
 * Calculator: When ENTER is pressed, NVDA announces calculation results.
 * Insider Hub: Meant to be used by Windows Insiders running an Insider build.
