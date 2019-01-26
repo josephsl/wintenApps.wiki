@@ -17,6 +17,13 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 19.02
+
+* Requires Windows 10 Version 1803 or later.
+* Standalone add-on update feature has been removed.
+* Action center: item status announcement and brightness button handler is now part of NVDA 2019.1.
+* Alarms and clock: time picker fix is now part of NVDA 2019.1.
+
 ## Version 19.01
 
 * Standalone add-on update feature has been marked for deprecation. For future add-on updates, Add-on Updater add-on should be used.
