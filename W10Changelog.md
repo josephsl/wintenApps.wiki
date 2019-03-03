@@ -18,7 +18,7 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
-## Version 18.03
+## Version 19.03
 
 * Initial support for Windows 10 Version 1903 (April 2019 Update).
 * NVDA will no longer play error tones or do nothing if this add-on becomes active from Windows 7 and 8.1.
