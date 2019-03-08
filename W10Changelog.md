@@ -23,6 +23,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 * Initial support for Windows 10 Version 1903 (April 2019 Update).
 * NVDA will no longer play error tones or do nothing if this add-on becomes active from Windows 7 and 8.1.
 * In build 18323 and later, NVDA will now announce audio volume and brightness changes.
+* Mail: NVDA will no longer do anything or play error tones after closing this app.
 * Settings: cleanup progress will be announced in System/storage/Storage Sense.
 * Settings: In Version 1903, NVDA will correctly recognize options in Storage Sense combo boxes.
 
