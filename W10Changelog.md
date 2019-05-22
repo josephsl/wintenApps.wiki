@@ -18,6 +18,11 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 19.06
+
+* Modern keyboard: NVDA will no longer announce "clipboard" when there are items in the clipboard under some circumstances.
+* Modern keyboard: on some systems running Version 1903 (May 2019 Update), NVDA will no longer appear to do nothing when emoji panel opens.
+
 ## Version 19.05
 
 * In Version 1903, NVDA will announce volume and brightness changes immediately.
