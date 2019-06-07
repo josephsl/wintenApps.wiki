@@ -22,6 +22,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 * Modern keyboard: NVDA will no longer announce "clipboard" when there are items in the clipboard under some circumstances.
 * Modern keyboard: on some systems running Version 1903 (May 2019 Update), NVDA will no longer appear to do nothing when emoji panel opens.
+* Settings: in more recent revisions of Version 1803 and later, due to changes to Windows Update procedure for feature updates, a "download and install now" link has been added. NVDA will now announce the title for the new update if present.
 
 ## Version 19.05
 
