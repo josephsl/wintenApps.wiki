@@ -19,6 +19,12 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 19.09
+
+* App name and version for various universal apps are now shown correctly.
+* Calculator: Added support for always on mode in future Calculator releases.
+* Microsoft Edge: Removed suggestions sound playback for address omnibar.
+
 ## Version 19.08 (Windows 10 turns four years old)
 
 * NVDA 2019.1 is required.
