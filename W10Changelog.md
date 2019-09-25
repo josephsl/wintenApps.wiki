@@ -12,16 +12,18 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 * Windows 10 Version 1703 (build 15063): March 2017-June 2018
 * Windows 10 Version 1709 (build 16299): August 2017-January 2019
 * Windows 10 Version 1803 (build 17134): March 2018-july 2019
-* Windows 10 Version 1809 (build 17763): September 2018-present
+* Windows 10 Version 1809 (build 17763): September 2018-January 2020
 * Windows 10 Version 1903 (build 18362): March 2019-present
-* Windows 10 Version 19H2: August 2019-present
+* Windows 10 Version 1909 (build 18363): August 2019-present
 * Windows 10 Version 20H1: under development
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 19.10
+
 ## Version 19.09
 
-* App name and version for various universal apps are now shown correctly.
+* App name and version for various Microsoft Store apps are now shown correctly.
 * Calculator: Added support for always on mode in future Calculator releases.
 * Microsoft Edge: Removed suggestions sound playback for address omnibar.
 
