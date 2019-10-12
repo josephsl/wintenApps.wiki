@@ -22,9 +22,11 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 ## Version 19.10
 
 * Removed Version 1909 detection message from the log.
+* NVDA will no longer announce "blank" when pressing up or down arrow to open all apps views in Start menu.
 * Cortana: added support for conversation UI introduced in build 18922 and later, including announcing textual responses from Cortana.
 * Modern keyboard: Added support for modern Chinese, Japanese, and Korean (CJK) IME candidates interface introduced in 20H1 build 18965 and later.
 * Settings: Storage Sense combo box announcement fix has been added for Version 1909 support.
+* Windows Search/File Explorer: NVDA will no longer announce search results twice when reviewing results, which also makes braille output more consistent when reviewing items.
 
 ## Version 19.09
 
@@ -35,7 +37,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 ## Version 19.08 (Windows 10 turns four years old)
 
 * NVDA 2019.1 is required.
-* Initial support for Windows 10 Version 1909 (October 2019 Update).
+* Initial support for Windows 10 Version 1909 (November 2019 Update).
 * Requires Windows 10 Version 1809 or later.
 * If running on 1909 builds, NVDA will recognize this fact and record this information in the log.
 * Cortana/File Explorer: In build 18945 and later, modern search experience in File Explorer powered by Cortana user interface is supported, which was backported to Version 1909 later.
