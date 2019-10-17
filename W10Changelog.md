@@ -26,12 +26,12 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 * Cortana: added support for conversation UI introduced in build 18922 and later, including announcing textual responses from Cortana.
 * Modern keyboard: Added support for modern Chinese, Japanese, and Korean (CJK) IME candidates interface introduced in 20H1 build 18965 and later.
 * Settings: Storage Sense combo box announcement fix has been added for Version 1909 support.
-* Windows Search/File Explorer: NVDA will no longer announce search results twice when reviewing results, which also makes braille output more consistent when reviewing items.
+* Windows Search/File Explorer: NVDA will no longer announce search results twice when reviewing results, which also makes braille output more consistent when reviewing items. This is applicable in Version 1909 (November 2019 Update) and later.
 
 ## Version 19.09
 
 * App name and version for various Microsoft Store apps are now shown correctly.
-* Calculator: Added support for always on mode in future Calculator releases.
+* Calculator: Added support for always on mode in Calculator version 10.1908 and later.
 * Microsoft Edge: Removed suggestions sound playback for address omnibar.
 
 ## Version 19.08 (Windows 10 turns four years old)
