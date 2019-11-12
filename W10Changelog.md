@@ -22,6 +22,8 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 ## Version 19.11
 
 * NVDA 2019.2 is required.
+* The following UIA events are recognized: drag target enter, drag target leave, drag target dropped.
+* When arranging Start menu tiles or Action Center quick actions with Alt+Shift+arrow keys, NVDA will announce information on dragged items or new position of the dragged item.
 
 ## Version 19.10
 
