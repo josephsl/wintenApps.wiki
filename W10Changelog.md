@@ -20,6 +20,11 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 20.01
+
+* NVDA 2019.3 is required due to massive internal changes that affect this add-on.
+* Various workarounds that were included with the add-on are now part of NVDA. These include silence bug in Mail, suggestion sound bug fix for EdgeHTML based Microsoft Edge, recognizing tool tips from universal apps, among others.
+
 ## Version 19.11
 
 * NVDA 2019.2 is required.
