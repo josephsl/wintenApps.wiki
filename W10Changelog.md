@@ -24,6 +24,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 * NVDA 2019.3 is required due to massive internal changes that affect this add-on.
 * Various workarounds that were included with the add-on are now part of NVDA. These include silence bug in Mail, suggestion sound bug fix for EdgeHTML based Microsoft Edge, recognizing tool tips from universal apps, among others.
+* Settings: Developer mode label for Version 2004 has been corrected.
 
 ## Version 19.11
 
