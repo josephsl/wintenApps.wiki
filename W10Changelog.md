@@ -20,6 +20,13 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 20.02
+
+* Initial support for Windows 10 Version 2004 (20H1 Update).
+* Requires Windows 10 Version 1903 or later.
+* Removed app modules for Feedback Hub, File Explorer, Microsoft Edge (EdgeHTML and emergency Chromium based), Search App in 20H1, Shell Experience Host, and Text Input Host/Modern keyboard in 20H1. For 20H1 apps, NVDA itself includes them.
+* Removed submenu detection and position announcement workaround for various apps for consistency with recent Windows 10 and app changes.
+
 ## Version 20.01
 
 * NVDA 2019.3 is required due to massive internal changes that affect this add-on.
