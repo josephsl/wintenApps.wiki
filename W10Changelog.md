@@ -22,6 +22,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 20.03
 
+* IN recent releases of Word 365, NVDA will no longer announce "delete back word" when pressing Control+Backspace.
 * Cortana: text responses from Cortana in version 2 is now announced.
 * Mail and Calendar: added support for upcoming Calendar app.
 
