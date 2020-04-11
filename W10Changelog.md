@@ -20,6 +20,11 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 20.05
+
+* Added support for Microsoft Solitaire Collection.
+* Microsoft Solitaire Collection: NVDA will announce names of cards and card decks.
+
 ## Version 20.03
 
 * IN recent releases of Word 365, NVDA will no longer announce "delete back word" when pressing Control+Backspace.
