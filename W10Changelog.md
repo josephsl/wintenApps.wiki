@@ -33,7 +33,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 ## Version 20.02
 
-* Initial support for Windows 10 Version 2004 (20H1 Update).
+* Initial support for Windows 10 Version 2004 (May 2020 Update).
 * Requires Windows 10 Version 1903 or later.
 * Removed app modules for Feedback Hub, File Explorer, Microsoft Edge (EdgeHTML and emergency Chromium based), Search App in 20H1, Shell Experience Host, and Text Input Host/Modern keyboard in 20H1. For 20H1 apps, NVDA itself includes them.
 * Removed submenu detection and position announcement workaround for various apps for consistency with recent Windows 10 and app changes.
