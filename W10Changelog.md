@@ -23,6 +23,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 ## Version 20.06
 
 * Resolved many coding style issues and potential bugs with Flake8.
+* Announcements such as volume/brightness changes in File Explorer and app update notifications from Microsoft Store can be suppressed by turning off Report Notifications in NVDA's object presentation settings.
 
 ## Version 20.05
 
