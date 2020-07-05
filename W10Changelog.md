@@ -24,6 +24,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 ## Version 20.07
 
 * Requires Windows 10 Version 1909 or later.
+* Open With dialog in Version 2004 (May 2020 Update) and later is announced when opened.
 * Cortana: text responses from non-English Cortana in May 2020 Update are now announced.
 
 ## Version 20.06
