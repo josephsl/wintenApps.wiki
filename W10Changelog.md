@@ -21,6 +21,16 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 20.08
+
+* NVDA 2020.1 or later is required.
+* Initial support for Windows 10 Version 20H2 (Second 2020 Update).
+* Open With dialog fix has been extended to Version 1909.
+* Calculator: NVDA will announce more notices such as memory operations.
+* Modern keyboard: added workarounds to support selective UIA event registration flag introduced in recent NVDA alpha snapshots.
+* Modern keyboard: various usability improvements, especially for braille users when reviewing emoji groups.
+* Windows Store: Product update announcements are once again announced in version 12007 or later.
+
 ## Version 20.07
 
 * Requires Windows 10 Version 1909 or later.
