@@ -21,7 +21,7 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
-## Version 20.08
+## Version 20.08 (Another year, another release)
 
 * NVDA 2020.1 or later is required.
 * Initial support for Windows 10 Version 20H2 (Second 2020 Update).
