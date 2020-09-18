@@ -21,12 +21,13 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
-## Version 20.08 (Another year, another release)
+## Version 20.08 (Another anniversary, another release)
 
 * NVDA 2020.1 or later is required.
-* Initial support for Windows 10 Version 20H2 (Second 2020 Update).
+* Initial support for Windows 10 Version 20H2 (October 2020 Update).
 * Open With dialog fix has been extended to Version 1909.
 * Calculator: NVDA will announce more notices such as memory operations.
+* Cortana: text responses from app version 2.2007.24 or later are announced.
 * Modern keyboard: added workarounds to support selective UIA event registration flag introduced in recent NVDA alpha snapshots.
 * Modern keyboard: various usability improvements, especially for braille users when reviewing emoji groups.
 * Windows Store: Product update announcements are once again announced in version 12007 or later.
@@ -212,7 +213,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 * Requires NVDA 2018.2.
 * Various fixes included in this add-on are now part of NVDA. These include no more announcement of "unknown" when opening quick link menu (Windows+X), announcing notifications from newer apps releases and so on.
-* In Windows 10 Redstone 5 builds with Sets enabled, when switching between Sets tabs, NvDA will announce name and position of the tab you are switching to.
+* In Windows 10 Redstone 5 builds with Sets enabled, when switching between Sets tabs, NVDA will announce name and position of the tab you are switching to.
 * NVDA will no longer announce Start menu size text when changing screen resolutions or orientation.
 * NVDA will announce various dialogs as "dialog".
 * Calculator: NVDA will announce unit conversion values in recent Calculator releases.
@@ -346,7 +347,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 ## Version 17.02
 
 * Requires NVDA 2016.4 or later.
-* Added ability to check for add-on updates (automatic or manual) via the new Windows 10 App Essentials dialog found in NvDA Preferences menu. By default, stable and development versions will check for new updates automatically on a weekly or daily basis, respectively.
+* Added ability to check for add-on updates (automatic or manual) via the new Windows 10 App Essentials dialog found in NVDA Preferences menu. By default, stable and development versions will check for new updates automatically on a weekly or daily basis, respectively.
 * NVDA can announce suggestion count when performing a search in majority of cases. This option is controlled by "Report object position information" in Object presentation dialog.
 * Added support for Windows Defender Security Center in build 15007 or later. Windows Defender in build 14986 is also supported.
 * Mail: When reviewing items in messages list, you can now use table navigation commands to review message headers.
@@ -402,7 +403,7 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 * Introduced localizations.
 * Added support for new Cortana command Windows+Shift+C).
 * Basic support for Skype Preview (UWP) app.
-* Skype Preview: NVDA will announce who is typing while chatting, and partial return of Control+NvDA+number row commands to read chat history.
+* Skype Preview: NVDA will announce who is typing while chatting, and partial return of Control+NVDA+number row commands to read chat history.
 * Settings: When combo box items are changed, NVDA will no longer announce items multiple times.
 
 ## Version 16.07
