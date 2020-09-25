@@ -21,6 +21,13 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 20.10
+
+* It is no longer necessary to restart NVDA with debug logging mode to read debug messages from log viewer. You can view debug messages if log level is set to "debug" from NVDA's general settings panel.
+* Cortana: NVDA will no longer appear to do nothing or play error tones when Cortana version 2 window loses focus.
+* Modern keyboard: improved support for modern IME such as Microsoft Quick Input for Chinese. In particular, when modern Chinese, Japanese, and Korean IME opens, the first few candidates will be announced similar to older IME candidate window.
+* Modern keyboard: Hardware keyboard input suggestions are once again announced in Version 1909. If using NVDA 2020.3 or later, disable selective UIA event registration from NVDA's Advanced settings panel.
+
 ## Version 20.08 (Another anniversary, another release)
 
 * NVDA 2020.1 or later is required.
