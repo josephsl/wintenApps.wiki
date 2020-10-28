@@ -21,6 +21,11 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 20.11
+
+* NVDA 2020.2 or later is required.
+* Resolved more coding style issues and potential bugs with Flake8.
+
 ## Version 20.10
 
 * It is no longer necessary to restart NVDA with debug logging mode to read debug messages from log viewer. You can view debug messages if log level is set to "debug" from NVDA's general settings panel.
