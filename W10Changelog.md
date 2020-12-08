@@ -25,7 +25,6 @@ For each version entry, minor versions (such as 18.06.1) are included under majo
 
 * NVDA 2020.2 or later is required.
 * Resolved more coding style issues and potential bugs with Flake8.
-* Calculator: NVDA will once again announce calculator history items in version 10.2009 and later.
 
 ## Version 20.10
 
