@@ -6,18 +6,18 @@ This page lists release changelogs for Windows 10 App Essentials add-on.
 
 For each Windows 10 release, Windows 10 App Essentials provides support for at least twelve months.
 
-* Windows 10 Version 1507 (build 10240): September 2015-November 2016
-* Windows 10 Version 1511 (build 10586): December 2015-June 2017
-* Windows 10 Version 1607 (build 14393): July 2016-December 2017
-* Windows 10 Version 1703 (build 15063): March 2017-June 2018
-* Windows 10 Version 1709 (build 16299): August 2017-January 2019
-* Windows 10 Version 1803 (build 17134): March 2018-july 2019
-* Windows 10 Version 1809 (build 17763): September 2018-January 2020
-* Windows 10 Version 1903 (build 18362): March 2019-June 2020
-* Windows 10 Version 1909 (build 18363): August 2019-January 2021
-* Windows 10 Version 2004 (build 19041): February 2020-present
-* Windows 10 Version 20H2 (build 19042): August 2020-present
-* Windows 10 Version 21H1: under development
+* Version 1507 (build 10240): September 2015-November 2016
+* Version 1511 (build 10586): December 2015-June 2017
+* Version 1607 (build 14393): July 2016-December 2017
+* Version 1703 (build 15063): March 2017-June 2018
+* Version 1709 (build 16299): August 2017-January 2019
+* Version 1803 (build 17134): March 2018-july 2019
+* Version 1809 (build 17763): September 2018-January 2020
+* Version 1903 (build 18362): March 2019-June 2020
+* Version 1909 (build 18363): August 2019-January 2021
+* Version 2004 (build 19041): February 2020-present
+* Version 20H2 (build 19042): August 2020-present
+* Version 21H1: under development
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
