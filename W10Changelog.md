@@ -21,6 +21,14 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 21.01
+
+* NVDA 2020.3 or later is required.
+* Various workarounds that were included with the add-on are now part of NVDA. These include reading Open With dialog content and better recognition of progressive web apps (PWA's) hosted by WWA Host process.
+* Removed app modules for Open With dialog and WWA Host process.
+* UIA help text (description change) property event is now tracked.
+* Calculator: NVDA will once again announce calculator history and memory entries in version 10.2009 and later.
+
 ## Version 20.11
 
 * NVDA 2020.2 or later is required.
