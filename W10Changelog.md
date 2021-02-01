@@ -21,6 +21,11 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 21.02
+
+* Requires Windows 10 Version 2004 or later.
+* Modern keyboard: added support for updated input experience panel (combined emoji panel and clipboard history) in build 21296 and later.
+
 ## Version 21.01
 
 * NVDA 2020.3 or later is required.
