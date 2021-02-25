@@ -17,7 +17,8 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 * Version 1909 (build 18363): August 2019-January 2021
 * Version 2004 (build 19041): February 2020-present
 * Version 20H2 (build 19042): August 2020-present
-* Version 21H1: under development
+* Version 21H1 (build 19043): March 2021-present
+* Version 21H2: under development
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
