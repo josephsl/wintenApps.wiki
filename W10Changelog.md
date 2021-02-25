@@ -21,6 +21,14 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 21.03
+
+* Initial support for Windows 10 Version 21H1 (First 2021 Update).
+* Parts of the add-on source code now includes type annotations.
+* When attempting to install the add-on on an unsupported Windows 10 release, an error dialog instead of a confirmation question will be presented and add-on installation will be blocked.
+* Modern keyboard: removed support for emoji panel changes introduced in Windows server 2022 Preview build 20200 series. Thits does not affect emoji panel support in other Windows 10 builds, including dev channel build 21300 series.
+* Settings: if two or more optional updates are available and one of them happens to be a preview cumulative update, NVDA will no longer include extraneous text for "View optional updates" link.
+
 ## Version 21.02
 
 * Requires Windows 10 Version 2004 or later.
