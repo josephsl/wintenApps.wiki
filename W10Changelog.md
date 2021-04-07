@@ -22,6 +22,13 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 21.04
+
+* Resolved additional issues via Flake8.
+* Calculator: calculation results from standard and scientific calculator modes will be announced in braille in addition to speech announcements.
+* Calculator: calculation expressions will be announced in braille.
+* Calculator: NVDA will announce calculator results when Delete key is pressed to clear results.
+
 ## Version 21.03
 
 * Initial support for Windows 10 Version 21H1 (First 2021 Update).
