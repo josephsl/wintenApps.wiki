@@ -11,7 +11,7 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 * Version 1607 (build 14393): July 2016-December 2017
 * Version 1703 (build 15063): March 2017-June 2018
 * Version 1709 (build 16299): August 2017-January 2019
-* Version 1803 (build 17134): March 2018-july 2019
+* Version 1803 (build 17134): March 2018-July 2019
 * Version 1809 (build 17763): September 2018-January 2020
 * Version 1903 (build 18362): March 2019-June 2020
 * Version 1909 (build 18363): August 2019-January 2021
