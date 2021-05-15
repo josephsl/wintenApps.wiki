@@ -193,6 +193,15 @@ Despite not being identified as such, some windows are actually dialogs. These i
 
 In old add-on releases, NVDA would consult a list of known dialog class names in hopes of catching a dialog. In newer releases, especially if run on Windows 10 Version 1809 and later, UIA IsDialog property is used to catch dialog elements. Once dialogs are recognized, NVDA will read contents of these dialogs automatically when they appear. This has been simplified in NVDA 2018.3 as NVDA itself will try its best to recognize more dialogs, including those marked as a dialog via UIA in Version 1809. However, there are windows that are actually dialogs, so the add-on still ships with a list of known dialog classes to be consulted by NVDA.
 
+#### Drag and drop events
+
+Some controls allow draggin and dropping items using keyboard commands. This is used when rearranging Start menu tiles, moving Action Center items around, and in newer Windows Insider Preview builds reordering virtual desktops. This is done by pressing Alt+Shift+left or right arrow keys.
+
+The controls listed above raise UIA drag and drop events, equivalent to mouse drag/drop events. Up to six UIA events are defined to notify UIA clients such as NVDA when drag or drop operation starts, is happening, or items were dragged or dropped. Of these, NVDA listens to the following events to announce new location of the just dragged item:
+
+* Drag complete: raised by the item itself when it is dragged somewhere.
+* Drop target dropped: a container such as a list notifies UIA clients if an item inside it is dragged to a new position.
+
 ## App modules for universal apps
 
 In addition to Windows 10 Objects global plugin, the add-on comes with app modules designed to provide extra support for various universal apps that comes with Windows 10. These modules include enhancers and/or fixers, broadly divided into five categories:
