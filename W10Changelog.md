@@ -22,6 +22,13 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 
 For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 21.06
+
+* NVDA 2020.4 or later is required.
+* The following UIA events were renamed to make them consistent with actual UI Automation event names: drag target enter to drop target enter, drag target leave to drop target leave, drag target dropped to drop target dropped.
+* Modern keyboard: in build 21300 and later, with focus mode active from places such as web browsers, NVDA will no longer announce blank when using the arrow keys to navigate among emojis.
+* Modern keyboard: when pressing Escape key to close emoji panel or clipboard history in build 21300 and later, focus will move back to the control you were working on before modern keyboard interface was opened. In some cases, Escape key should be pressed twice.
+
 ## Version 21.04
 
 * Resolved additional issues via Flake8.
