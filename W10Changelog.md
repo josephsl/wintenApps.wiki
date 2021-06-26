@@ -1,10 +1,16 @@
-# Windows 10 App Essentials Changelog #
+# Windows App Essentials Changelog #
 
-This page lists release changelogs for Windows 10 App Essentials add-on.
+This page lists release changelogs for Windows App Essentials add-on.
 
-## Supported Windows 10 releases
+Note: originally called Windows 10 App Essentials, this add-on was renamed to Windows App Essentials in 2021 to reflect support for future Windows releases such as Windows 11. Internally, it is still called Windows 10 App Essentials or WinTenApps to reflect the ad-on's origins and to denote actual Windows system version in use (10.0).
 
-For each Windows 10 release, Windows 10 App Essentials provides support for at least twelve months.
+## Supported Windows releases
+
+For each Windows release, Windows App Essentials provides support for at least twelve months.
+
+### Windows 10
+
+Also corresponds to Windows 10 App Essentials era.
 
 * Version 1507 (build 10240): September 2015-November 2016
 * Version 1511 (build 10586): December 2015-June 2017
@@ -20,7 +26,13 @@ For each Windows 10 release, Windows 10 App Essentials provides support for at l
 * Version 21H1 (build 19043): March 2021-present
 * Version 21H2: under development
 
-For each version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
+### Windows 11
+
+Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on name and Windows releases with the introduction of Windows 11. Unless otherwise stated, the following versions refer to Windows 11.
+
+* Version initial: under development
+
+For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
 ## Version 21.06
 
