@@ -39,6 +39,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 * NVDA 2020.4 or later is required.
 * Various features that were included with the add-on are now part of NVDA. These include IME support in modern keyboard and silencing speech when entering expressions in Calculator.
 * The following UIA events were renamed to make them consistent with actual UI Automation event names: drag target enter to drop target enter, drag target leave to drop target leave, drag target dropped to drop target dropped.
+* If running on Windows 11 builds, NVDA will recognize this fact and record this information in the log, along with presenting a warning message when trying to install it on Windows 11.
 * Modern keyboard: in build 21300 and later, with focus mode active from places such as web browsers, NVDA will no longer announce blank when using the arrow keys to navigate among emojis.
 * Modern keyboard: when pressing Escape key to close emoji panel or clipboard history in build 21300 and later, focus will move back to the control you were working on before modern keyboard interface was opened. In some cases, Escape key should be pressed twice.
 
