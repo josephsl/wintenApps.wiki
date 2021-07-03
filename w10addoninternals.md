@@ -384,6 +384,7 @@ In terms of NVDA, what made usability of Windows 10 and later better was not onl
 ## References
 
 * Windows 10 (Wikipedia): https://en.wikipedia.org/wiki/Windows_10
+* Windows 11 (Wikipedia): https://en.wikipedia.org/wiki/Windows_11
 * Windows Insider Program (Microsoft): https://insider.windows.com/
 * Windows as a Service Overview (Microsoft Docs): https://docs.microsoft.com/en-us/windows/deployment/update/waas-overview
 * What's a Universal Windows Platform (UWP) App (Microsoft UWP App Developer): https://docs.microsoft.com/en-us/windows/uwp/get-started/whats-a-uwp
