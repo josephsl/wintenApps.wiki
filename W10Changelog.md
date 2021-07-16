@@ -21,16 +21,16 @@ Also corresponds to Windows 10 App Essentials era.
 * Version 1809 (build 17763): September 2018-January 2020
 * Version 1903 (build 18362): March 2019-June 2020
 * Version 1909 (build 18363): August 2019-January 2021
-* Version 2004 (build 19041): February 2020-June 2021
+* Version 2004 (build 19041): February 2020-July 2021
 * Version 20H2 (build 19042): August 2020-present
 * Version 21H1 (build 19043): March 2021-present
-* Version 21H2: under development
+* Version 21H2 (build 19044/Windows 10, 20348/Server 2022): under development
 
 ### Windows 11
 
 Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on name and Windows releases with the introduction of Windows 11. Unless otherwise stated, the following versions refer to Windows 11.
 
-* Version initial: under development
+* Version 21H2 (build 22000): under development
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
