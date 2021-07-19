@@ -6,11 +6,11 @@ Note: originally called Windows 10 App Essentials, this add-on was renamed to Wi
 
 ## Supported Windows releases
 
-For each Windows release, Windows App Essentials provides support for at least twelve months.
+For each Windows release, Windows App Essentials provides support for at least twelve months except Windows Insider Preview where the add-on supports latest build.
 
 ### Windows 10
 
-Also corresponds to Windows 10 App Essentials era.
+Also corresponds to Windows 10 App Essentials era. The add-on supports a given Windows 10 feature update for at least 12 months.
 
 * Version 1507 (build 10240): September 2015-November 2016
 * Version 1511 (build 10586): December 2015-June 2017
@@ -28,7 +28,7 @@ Also corresponds to Windows 10 App Essentials era.
 
 ### Windows 11
 
-Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on name and Windows releases with the introduction of Windows 11. Unless otherwise stated, the following versions refer to Windows 11.
+Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on name with the introduction of Windows 11. The add-on supports a given Windows 11 feature update for at least 18 months.
 
 * Version 21H2 (build 22000): under development
 
