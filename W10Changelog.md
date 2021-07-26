@@ -40,7 +40,7 @@ Renamed to Windows App Essentials but things remain the same.
 
 * Initial support for Windows 10 Version 21H2 (Second 2021 Update), unofficial support for Windows Server 2022. These two releases have different build numbers.
 * Requires Windows 10 Version 20H2 or later.
-* Experimental support for Windows 11, not to be confused with Windows 10 Version 21H2.
+* Experimental support for Windows 11 Version 21H2 (RTM), not to be confused with Windows 10 Version 21H2.
 * Windows Search (formerly classic Cortana) and modern keyboard app modules were renamed to reflect executable names for these apps in Version 2004 and later.
 * Removed app module for combined Mail and Calendar (experimental version) as separate apps were reinstated in late 2020.
 * The ability to track and log events for most events is handled by a new add-on named Event Tracker. Consequently, tracking events such as name change and controler for events is deprecated and will be removed in a future release.
