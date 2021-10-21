@@ -60,7 +60,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 Renamed to Windows App Essentials but things remain the same.
 
-* Initial support for Windows 10 Version 21H2 (Second 2021 Update), unofficial support for Windows Server 2022. These two releases have different build numbers.
+* Initial support for Windows 10 Version 21H2 (November 2021 Update), unofficial support for Windows Server 2022. These two releases have different build numbers.
 * Requires Windows 10 Version 20H2 or later.
 * Experimental support for Windows 11 Version 21H2 (RTM), not to be confused with Windows 10 Version 21H2.
 * Windows Search (formerly classic Cortana) and modern keyboard app modules were renamed to reflect executable names for these apps in Version 2004 and later.
