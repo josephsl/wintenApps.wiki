@@ -34,6 +34,15 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 21.11
+
+* Partially removed the ability to recognize additional dialogs as recent Windows and app updates improve NVDA's ability to detect dialogs without help from the add-on. Dialogs with UIA class names included in NVDA will still be detected.
+* The debug log prefix was changed from "W10" to "winapps" to reflect the renamed add-on.
+* It is no longer required to enable report object position information option from NVDA's object presentation settings to be notified about suggestion count when searching in various apps.
+* Roles for headings found in apps such as Settings app are properly marked as headings when displaying developer info for navigator object (NVDA+F1).
+* Microsoft Store: removed download list item label workaround in Windows 10 Store as the item label includes download status.
+* Modern keyboard: in Windows 11, IME and hardware input suggestion candidate items are no longer announced twice.
+
 ## Version 21.10
 
 * NVDA 2021.2 is required due to massive internal changes including control types refactor that affect this add-on.
