@@ -35,6 +35,18 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 22.01
+
+* Transferred layout invalidated event tracking and logging to Event Tracker add-on.
+* The following UIA events are no longer tracked and logged due to lack of useful information: drag start, drag cancel, drop target enter, drop target leave.
+* XAML heading recognition is deprecated and will be removed in a future release as it caused problems in apps such as Calculator and Settings.
+* Removed app modules for File Explorer and Microsoft Store as Store version 2 (Windows 10/11) provides better support for download progress announcements without using the app module.
+* Added support for Windows 11 Notepad.
+* File Explorer: due to compatibility issues with other add-ons, File Explorer app module was removed which may cause increased verbosity when switching between apps in Windows 11. The fix for "pane" announcement issue when switching apps is not affected.
+* Notepad (Windows 11 preview): NVDA will announce status items such as line and column information when report status bar command (NVDA+End in desktop layout, NvDA+Shift+End in laptop layout) is performed.
+* Notepad (Windows 11 preview): NVDA will no longer announce entered text when pressing Enter key from the document.
+* Settings: in Windows 11, breadcrumb bar items are properly recognized.
+
 ## Version 21.11
 
 * Partially removed the ability to recognize additional dialogs as recent Windows and app updates improve NVDA's ability to detect dialogs without help from the add-on. Dialogs with UIA class names included in NVDA will still be detected.
@@ -359,7 +371,7 @@ Renamed to Windows App Essentials but things remain the same.
 * Restored compatibility with NVDA 2017.4.
 * NVDA will now track UIA notification event introduced in Version 1709 (Fall Creators Update). This allows NVDA to announce notifications in apps such as Microsoft Edge, Microsoft Store, Calculator, Alarms and Clock and others. With debug logging enabled, NVDA will output debug information about this event to the log.
 * Added support for IUIAutomation4 and IUIAutomation5 interfaces (works properly with NVDA 2018.1 or later).
-* Calculator: Resolved double-speaking issue when announcing calculation results ion some areas.
+* Calculator: Resolved double-speaking issue when announcing calculation results in some areas.
 
 ## Version 18.02
 
