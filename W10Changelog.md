@@ -42,10 +42,10 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 * XAML heading recognition is deprecated and will be removed in a future release as it caused problems in apps such as Calculator and Settings.
 * Removed app modules for File Explorer and Microsoft Store as Store version 2 (Windows 10/11) provides better support for download progress announcements without using the app module.
 * Added support for Windows 11 Notepad.
-* File Explorer: due to compatibility issues with other add-ons, File Explorer app module was removed which may cause increased verbosity when switching between apps in Windows 11. The fix for "pane" announcement issue when switching apps is not affected.
+* File Explorer: Due to compatibility issues with other add-ons, File Explorer app module was removed which may cause increased verbosity when switching between apps in Windows 11. The fix for "pane" announcement issue when switching apps is not affected.
 * Notepad (Windows 11 preview): NVDA will announce status items such as line and column information when report status bar command (NVDA+End in desktop layout, NvDA+Shift+End in laptop layout) is performed.
 * Notepad (Windows 11 preview): NVDA will no longer announce entered text when pressing Enter key from the document.
-* Settings: in Windows 11, breadcrumb bar items are properly recognized.
+* Settings: In Windows 11, breadcrumb bar items are properly recognized.
 
 ## Version 21.11
 
@@ -53,8 +53,8 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 * The debug log prefix was changed from "W10" to "winapps" to reflect the renamed add-on.
 * It is no longer required to enable report object position information option from NVDA's object presentation settings to be notified about suggestion count when searching in various apps.
 * Roles for headings found in apps such as Settings app are properly marked as headings when displaying developer info for navigator object (NVDA+F1).
-* Microsoft Store: removed download list item label workaround in Windows 10 Store as the item label includes download status.
-* Modern keyboard: in Windows 11, IME and hardware input suggestion candidate items are no longer announced twice.
+* Microsoft Store: Removed download list item label workaround in Windows 10 Store as the item label includes download status.
+* Modern keyboard: In Windows 11, IME and hardware input suggestion candidate items are no longer announced twice.
 
 ## Version 21.10
 
@@ -66,17 +66,17 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 * The Windows 11 support notice dialog for stable add-on releases and a startup message for detecting Windows 11 are removed.
 * With event tracking for most events transferred to Event Tracker add-on, only events added by this add-on such as layout invalidated event will be tracked and logged, as well as removed the ability to track specific events and/or events coming from specific apps.
 * The ability to recognize additional dialogs is deprecated and will be removed in a future release as Windows and apps were updated to let NvDA detect dialogs properly.
-* Mail: removed suggestions sound playback functionality for at address suggestions.
-* Windows Search: removed the Windows 10 search app module as it does not provide improved experience for braille users.
+* Mail: Removed suggestions sound playback functionality for at address suggestions.
+* Windows Search: Removed the Windows 10 search app module as it does not provide improved experience for braille users.
 
 ## Version 21.09
 
 * On systems running Windows Server releases such as Server 2022, a warning dialog will be presented when installing the add-on as most modern apps such as Microsoft Store are not present in server systems, thereby limiting add-on features.
 * When using Add-on Updater to update this add-on on unsupported Windows releases, the warning dialog will resemble the one shown when installing the add-on manually by being specific about minimum supported Windows release.
 * Removed dedicated search field support and transferred suggestions count announcement to a dedicated suggestions list view object.
-* Calculator: added support for redesigned Calculator (version 10.2109) included in Windows 11.
-* Calculator: removed memory and history item workaround in Calculator 10.2109 as these items have labels.
-* Modern keyboard: in Windows 11, it is no longer required to press the Escape key twice to close combined emoji panel and clipboard history.
+* Calculator: Added support for redesigned Calculator (version 10.2109) included in Windows 11.
+* Calculator: Removed memory and history item workaround in Calculator 10.2109 as these items have labels.
+* Modern keyboard: In Windows 11, it is no longer required to press the Escape key twice to close combined emoji panel and clipboard history.
 
 ## Version 21.08 (Windows 10 in transition)
 
@@ -93,9 +93,9 @@ Renamed to Windows App Essentials but things remain the same.
 * Added support for layout invalidated UIA event, used to announce suggestions count changes as search terms are entered.
 * When tracking events, information specific to certain events such as suggestion count for layout invalidated event will be logged separately from general information such as UIA element and Automation Id.
 * Removed additional dialog class names as the only place where it was applicable (Windows Insider Program sign up screen) is no longer a dialog.
-* Modern keyboard: in Windows 11, it is again possible to use the arrow keys to review emojis when emoji panel opens.
-* Settings: in Settings/Update and Security/Recovery/Reset, initial progress messages and content changes are announced even when selective UIA event registration is active.
-* Windows Search/File Explorer: in Windows 11, NVDA will no longer fail to announce suggestion count, caused by the Windows Search executable being renamed.
+* Modern keyboard: In Windows 11, it is again possible to use the arrow keys to review emojis when emoji panel opens.
+* Settings: In Settings/Update and Security/Recovery/Reset, initial progress messages and content changes are announced even when selective UIA event registration is active.
+* Windows Search/File Explorer: In Windows 11, NVDA will no longer fail to announce suggestion count, caused by the Windows Search executable being renamed.
 
 ## Version 21.06
 
@@ -103,14 +103,14 @@ Renamed to Windows App Essentials but things remain the same.
 * Various features that were included with the add-on are now part of NVDA. These include IME support in modern keyboard and silencing speech when entering expressions in Calculator.
 * The following UIA events were renamed to make them consistent with actual UI Automation event names: drag target enter to drop target enter, drag target leave to drop target leave, drag target dropped to drop target dropped.
 * If running on Windows 11 builds, NVDA will recognize this fact and record this information in the log, along with presenting a warning message when trying to install it on Windows 11.
-* Modern keyboard: in build 21300 and later, with focus mode active from places such as web browsers, NVDA will no longer announce blank when using the arrow keys to navigate among emojis.
-* Modern keyboard: when pressing Escape key to close emoji panel or clipboard history in build 21300 and later, focus will move back to the control you were working on before modern keyboard interface was opened. In some cases, Escape key should be pressed twice.
+* Modern keyboard: In build 21300 and later, with focus mode active from places such as web browsers, NVDA will no longer announce blank when using the arrow keys to navigate among emojis.
+* Modern keyboard: When pressing Escape key to close emoji panel or clipboard history in build 21300 and later, focus will move back to the control you were working on before modern keyboard interface was opened. In some cases, Escape key should be pressed twice.
 
 ## Version 21.04
 
 * Resolved additional issues via Flake8.
-* Calculator: calculation results from standard and scientific calculator modes will be announced in braille in addition to speech announcements.
-* Calculator: calculation expressions will be announced in braille.
+* Calculator: Calculation results from standard and scientific calculator modes will be announced in braille in addition to speech announcements.
+* Calculator: Calculation expressions will be announced in braille.
 * Calculator: NVDA will announce calculator results when Delete key is pressed to clear results.
 
 ## Version 21.03
@@ -118,13 +118,13 @@ Renamed to Windows App Essentials but things remain the same.
 * Initial support for Windows 10 Version 21H1 (May 2021 Update).
 * Parts of the add-on source code now includes type annotations.
 * When attempting to install the add-on on an unsupported Windows 10 release, an error dialog instead of a confirmation question will be presented and add-on installation will be blocked.
-* Modern keyboard: removed support for emoji panel changes introduced in Windows server 2022 Preview build 20200 series. This does not affect emoji panel support in other Windows 10 builds, including dev channel build 21300 series.
-* Settings: if two or more optional updates are available and one of them happens to be a preview cumulative update, NVDA will no longer include extraneous text for "View optional updates" link.
+* Modern keyboard: Removed support for emoji panel changes introduced in Windows server 2022 Preview build 20200 series. This does not affect emoji panel support in other Windows 10 builds, including dev channel build 21300 series.
+* Settings: If two or more optional updates are available and one of them happens to be a preview cumulative update, NVDA will no longer include extraneous text for "View optional updates" link.
 
 ## Version 21.02
 
 * Requires Windows 10 Version 2004 or later.
-* Modern keyboard: added support for updated input experience panel (combined emoji panel and clipboard history) in build 21296 and later.
+* Modern keyboard: Added support for updated input experience panel (combined emoji panel and clipboard history) in build 21296 and later.
 
 ## Version 21.01
 
@@ -144,8 +144,8 @@ Renamed to Windows App Essentials but things remain the same.
 * It is no longer necessary to restart NVDA with debug logging mode to read debug messages from log viewer. You can view debug messages if log level is set to "debug" from NVDA's general settings panel.
 * Cortana: NVDA will no longer appear to do nothing or play error tones when Cortana version 2 window loses focus.
 * Cortana: NVDA will announce Cortana's responses in version 2.20102 or later.
-* Modern keyboard: improved support for modern IME such as Microsoft Quick Input for Chinese. In particular, when modern Chinese, Japanese, and Korean IME opens, the first few candidates will be announced similar to older IME candidate window.
-* Modern keyboard: hardware keyboard input suggestions are once again announced in Version 1909. If using NVDA 2020.3 or later, disable selective UIA event registration from NVDA's Advanced settings panel.
+* Modern keyboard: Improved support for modern IME such as Microsoft Quick Input for Chinese. In particular, when modern Chinese, Japanese, and Korean IME opens, the first few candidates will be announced similar to older IME candidate window.
+* Modern keyboard: Hardware keyboard input suggestions are once again announced in Version 1909. If using NVDA 2020.3 or later, disable selective UIA event registration from NVDA's Advanced settings panel.
 * Modern keyboard: NVDA will announce selected emoji if emoji panel is opened more than once in build 20226.
 * Modern keyboard: NVDA will no longer announce first people emoji when people category is selected in emoji panel.
 
@@ -155,16 +155,16 @@ Renamed to Windows App Essentials but things remain the same.
 * Initial support for Windows 10 Version 20H2 (October 2020 Update).
 * Open With dialog fix has been extended to Version 1909.
 * Calculator: NVDA will announce more notices such as memory operations.
-* Cortana: text responses from app version 2.2007.24 or later are announced.
-* Modern keyboard: added workarounds to support selective UIA event registration flag introduced in recent NVDA alpha snapshots.
-* Modern keyboard: various usability improvements, especially for braille users when reviewing emoji groups.
+* Cortana: Text responses from app version 2.2007.24 or later are announced.
+* Modern keyboard: Added workarounds to support selective UIA event registration flag introduced in recent NVDA alpha snapshots.
+* Modern keyboard: Various usability improvements, especially for braille users when reviewing emoji groups.
 * Windows Store: Product update announcements are once again announced in version 12007 or later.
 
 ## Version 20.07
 
 * Requires Windows 10 Version 1909 or later.
 * Open With dialog in Version 2004 (May 2020 Update) and later is announced when opened.
-* Cortana: text responses from non-English Cortana in May 2020 Update are now announced.
+* Cortana: Text responses from non-English Cortana in May 2020 Update are now announced.
 
 ## Version 20.06
 
@@ -179,8 +179,8 @@ Renamed to Windows App Essentials but things remain the same.
 ## Version 20.03
 
 * IN recent releases of Word 365, NVDA will no longer announce "delete back word" when pressing Control+Backspace.
-* Cortana: text responses from Cortana in version 2 is now announced.
-* Mail and Calendar: added support for upcoming Calendar app.
+* Cortana: Text responses from Cortana in version 2 is now announced.
+* Mail and Calendar: Added support for upcoming Calendar app.
 
 ## Version 20.02
 
@@ -199,14 +199,14 @@ Renamed to Windows App Essentials but things remain the same.
 
 * NVDA 2019.2 is required.
 * The following UIA events are recognized: drag target enter, drag target leave, drag target dropped.
-* When arranging Start menu tiles or Action Center quick actions with Alt+Shift+arrow keys, NVDA will announce information on dragged items or new position of the dragged item.
-* Microsoft Edge (Chromium-based): added emergency support for Edge 79 or later for NVDA 2019.2.1.
+* When arranging Start menu tiles or Action center quick actions with Alt+Shift+arrow keys, NVDA will announce information on dragged items or new position of the dragged item.
+* Microsoft Edge (Chromium-based): Added emergency support for Edge 79 or later for NVDA 2019.2.1.
 
 ## Version 19.10
 
 * Removed Version 1909 detection message from the log.
 * NVDA will no longer announce "blank" when pressing up or down arrow to open all apps views in Start menu.
-* Cortana: added support for conversation UI introduced in build 18922 and later, including announcing textual responses from Cortana.
+* Cortana: Added support for conversation UI introduced in build 18922 and later, including announcing textual responses from Cortana.
 * Modern keyboard: Added support for modern Chinese, Japanese, and Korean (CJK) IME candidates interface introduced in 20H1 build 18965 and later.
 * Settings: Storage Sense combo box announcement fix has been added for Version 1909 support.
 * Windows Search/File Explorer: NVDA will no longer announce search results twice when reviewing results, which also makes braille output more consistent when reviewing items. This is applicable in Version 1909 (November 2019 Update) and later.
@@ -230,13 +230,13 @@ Renamed to Windows App Essentials but things remain the same.
 * Added tracking for text change event, and removed active text position change event from being tracked.
 * It is possible to tracke only specific events and/or events coming from specific apps.
 * In Version 1903 (May 2019 Update), NVDA will announce volume and brightness changes immediately if focused on File Explorer. This is now part of NVDA 2019.2.
-* Settings: more information is announced that weren't announced before.
+* Settings: More information is announced that weren't announced before.
 
 ## Version 19.06
 
 * Modern keyboard: NVDA will no longer announce "clipboard" when there are items in the clipboard under some circumstances.
-* Modern keyboard: on some systems running Version 1903 (May 2019 Update), NVDA will no longer appear to do nothing when emoji panel opens.
-* Settings: in more recent revisions of Version 1803 and later, due to changes to Windows Update procedure for feature updates, a "download and install now" link has been added. NVDA will now announce the title for the new update if present.
+* Modern keyboard: On some systems running Version 1903 (May 2019 Update), NVDA will no longer appear to do nothing when emoji panel opens.
+* Settings: In more recent revisions of Version 1803 and later, due to changes to Windows Update procedure for feature updates, a "download and install now" link has been added. NVDA will now announce the title for the new update if present.
 
 ## Version 19.05
 
@@ -248,7 +248,7 @@ Renamed to Windows App Essentials but things remain the same.
 * NVDA 2018.4 is required.
 * NVDA will no longer play error tones or do nothing if this add-on becomes active from unsupported releases of Windows 10.
 * Removed support for Skype universal app.
-* Settings: odd control labels for certain controls have been corrected.
+* Settings: Odd control labels for certain controls have been corrected.
 
 ## Version 19.03
 
@@ -256,22 +256,22 @@ Renamed to Windows App Essentials but things remain the same.
 * NVDA will no longer play error tones or do nothing if this add-on becomes active from Windows 7 and 8.1.
 * In build 18323 and later, NVDA will now announce audio volume and brightness changes.
 * Mail: NVDA will no longer do anything or play error tones after closing this app.
-* Settings: cleanup progress will be announced in System/storage/Storage Sense.
+* Settings: Disk cleanup progress will be announced in System/storage/Storage Sense.
 * Settings: In Version 1903, NVDA will correctly recognize options in Storage Sense combo boxes.
 
 ## Version 19.02
 
 * Requires Windows 10 Version 1803 or later.
 * Standalone add-on update feature has been removed.
-* Action center: item status announcement and brightness button handler is now part of NVDA 2019.1.
-* Alarms and clock: time picker fix is now part of NVDA 2019.1.
+* Action center: Item status announcement and brightness button handler is now part of NVDA 2019.1.
+* Alarms and clock: Time picker fix is now part of NVDA 2019.1.
 
 ## Version 19.01
 
 * Standalone add-on update feature has been marked for deprecation. For future add-on updates, Add-on Updater add-on should be used.
 * Microsoft Edge: NVDA will no longer play suggestion sound when pressing F11 to toggle full screen.
-* Modern keyboard: in build 18305 and later, NVDA will no longer do nothing when opening emoji panel or cloud clipboard paste screen.
-* Settings: no label workaround for various links and radio buttons have been removed, as Settings app ships with proper labels.
+* Modern keyboard: In build 18305 and later, NVDA will no longer do nothing when opening emoji panel or cloud clipboard paste screen.
+* Settings: No label workaround for various links and radio buttons have been removed, as Settings app ships with proper labels.
 
 ## Version 18.12
 
@@ -280,7 +280,7 @@ Renamed to Windows App Essentials but things remain the same.
 * Small changes to how some messages are presented in languages other than English.
 * In build 18282 and later, NVDA will no longer announce Start menu size text.
 * Modern keyboard: NVDA will announce search results for emojis if possible.
-* Settings: various links added in build 18282 with no labels now have labels.
+* Settings: Various links added in build 18282 with no labels now have labels.
 * Settings: Windows Update reminder dialog is recognized as a proper dialog.
 
 ## Version 18.11
@@ -288,14 +288,14 @@ Renamed to Windows App Essentials but things remain the same.
 * Backported UIA performance enhancement fix from NVDA 2018.4 for users using earlier NVDA releases, removed in 18.11.1 due to an issue with Google Chrome.
 * UIA item status property event is now tracked.
 * Action center: Brightness quick action is now a button instead of a toggle button.
-* Action center: various status changes such as Focus Assist and Brightness will be reported.
-* Mail: because using table navigation keys to navigate between message rows is not supported, NVDA will advise users of this limitation.
-* Microsoft Edge: text auto-complete will be tracked and announced in address omnibar.
-* Modern keyboard: when opening clipboard history (Windows+V in Version 1809) for the first time, NVDA will now announce current clipboard status.
+* Action center: Various status changes such as Focus Assist and Brightness will be reported.
+* Mail: Because using table navigation keys to navigate between message rows is not supported, NVDA will advise users of this limitation.
+* Microsoft Edge: Text auto-complete will be tracked and announced in address omnibar.
+* Modern keyboard: When opening clipboard history (Windows+V in Version 1809) for the first time, NVDA will now announce current clipboard status.
 * Modern keyboard: NVDA will no longer play error tones or do nothing when closing emoji panel in more recent Insider Preview builds.
-* Modern keyboard: in build 18262 and later (19H1), when emoji panel opens to People category, NVDA will announce first selected emoji instead of selected skin tone modifier to reduce verbosity.
-* Settings: in build 18267 and later (19H1), added labels for radio buttons for Search Indexer found in Cortana (Search)/Search Windows page.
-* Settings: progress of Disk Cleanup widget found in Settings/System/Storage/Storage sense/Free up space now page will be announced.
+* Modern keyboard: In build 18262 and later (19H1), when emoji panel opens to People category, NVDA will announce first selected emoji instead of selected skin tone modifier to reduce verbosity.
+* Settings: In build 18267 and later (19H1), added labels for radio buttons for Search Indexer found in Cortana (Search)/Search Windows page.
+* Settings: Progress of Disk Cleanup widget found in Settings/System/Storage/Storage sense/Free up space now page will be announced.
 * Settings: NVDA will no longer appear to do nothing or play error tones if using object navigation commands under some circumstances.
 
 ## Version 18.10
@@ -330,12 +330,12 @@ Renamed to Windows App Essentials but things remain the same.
 * Added UIA active text position change event (Redstone 5) to list of events to be tracked in debug mode.
 * NVDA will play a tone and log a message when encountering a dialog (through use of IsDialog property (Redstone 5) or after consulting a list of known dialog class names).
 * NVDA will recognize alert text in various apps and announce them via live region changed event. This includes aria-role=alert element in Microsoft Edge and other apps.
-* Calculator. Calculation results are no longer treated as headings.
+* Calculator: Calculation results are no longer treated as headings.
 * Modern keyboard: Reduced unnecessary verbosity when working with modern keyboard and its features. These include no longer announcing "Microsoft Candidate UI" when opening hardware keyboard input suggestions and staying silent when certain touch keyboard keys raise name change event on some systems.
-* Modern keyboard: in build 17704 and later, reduced verbosity when browsing emojis.
+* Modern keyboard: In build 17704 and later, reduced verbosity when browsing emojis.
 * Settings: More messages about Windows Update status are announced, especially if Windows Update encounters errors.
-* Settings: in Version 1803 and later, headings are announced when using object navigation to review screen content.
-* Settings: in Settings/Update and Security/Recovery/Reset, initial progress messages and content changes are announced.
+* Settings: In Version 1803 and later, headings are announced when using object navigation to review screen content.
+* Settings: In Settings/Update and Security/Recovery/Reset, initial progress messages and content changes are announced.
 
 ## Version 18.06
 
@@ -401,22 +401,22 @@ Renamed to Windows App Essentials but things remain the same.
 
 ## Version 17.10 (Fall Creators Update)
 
-* In more recent Windows Insider Preview builds, feature update entries are properly recognized in Settings/Update and Security/Windows Update/update history.
 * Modern keyboard: When looking up emojis via emoji panel, NVDA will announce emoji categories when moving to different emoji categories.
+* Settings: In more recent Windows Insider Preview builds, feature update entries are properly recognized in Update and Security/Windows Update/update history.
 
 ## Version 17.09 (Second Anniversary)
 
 * Requires NVDA 2017.3.
-* The workaround in place for tab key issue in Action Center for recent Fall Creators Update is gone, as Windows itself provides a fix.
+* Action center: The workaround in place for tab key issue in recent Fall Creators Update releases is gone, as Windows itself provides a fix.
 * Windows Store: In latest update (version 11708), content download progress is once again reported.
 
 ## Version 17.08 (Windows 10 Birthday Edition)
 
 * Initial support for Windows 10 Version 1709 (Fall Creators Update).
 * In Windows 10 App Essentials dialog, when changing update channels, if the previous channel was stable and then switched to development branch, a warning message will be presented when closing the dialog. Be sure to read the message and choose carefully, as development builds sometimes include features that could break on some systems.
-* In recent Fall Creators Update preview builds, when Action Center has no notifications and if you press Tab to move between items, you'll find that it won't work. A temporary workaround is now part of this add-on to restore this functionality until Microsoft comes up with a fix.
-* In Windows 10 Fall Creators Update preview build 16251 and later, NVDA will no longer play error tones or appear to do nothing when pressing Tab from Wi-Fi network connections window in Settings app.
+* Action center: In recent Fall Creators Update preview builds, when Action center has no notifications and if you press Tab to move between items, you'll find that it won't work. A temporary workaround is now part of this add-on to restore this functionality until Microsoft comes up with a fix.
 * Calculator: NVDA will announce live region changes when appropriate. This is done when the app is in converter mode, especially unit and currency conversion.
+* Settings: In Windows 10 Fall Creators Update preview build 16251 and later, NVDA will no longer play error tones or appear to do nothing when pressing Tab from Wi-Fi network connections window.
 * Skype: In recent releases, NVDA may not announce chat messages or play error tones when you press Control+NVDA+number row. This has been corrected.
 
 ## Version 17.07
@@ -424,7 +424,7 @@ Renamed to Windows App Essentials but things remain the same.
 * Requires Windows 10 Version 1607 or later.
 * When tracking live region change events, the debug information will say "liveRegionChange" to align with work being done by NV Access to support live region change event everywhere.
 * Added tracking information for element selected and window opened events, the latter used to help NV Access troubleshoot toast announcement problem.
-* Alerts in Edge and other applications that uses live region change event is announced. In some cases, this may result in double-speaking.
+* Alerts in Edge and other applications that use live region change event is announced. In some cases, this may result in double-speaking.
 * A new "development pilot" channel (hidden) is introduced, designed for people using NVDA and Windows 10 App Essentials development snapshots. The code in this channel removes legacy code and is designed to respond to changes made in NVDA master or next snapshots.
 * In Version 1703 and later, toasts will no longer be announced multiple times.
 * When pressing Windows+G to open Game Bar, NVDA will announce appearance of this window. Due to technical limitations, NVDA cannot interact with Game Bar.
@@ -450,7 +450,7 @@ Renamed to Windows App Essentials but things remain the same.
 
 ## Version 17.05
 
-* A new set of suggestions sounds were added, replacing the previous sounds set.
+* A new set of suggestion sounds were added, replacing the previous sounds set.
 * Laid the foundation to support wxPython 4.
 * Windows store: Fixed errors seen in Windows Store app where download progress wasn't announced.
 * Settings: In Version 1607 (build 14393) and later, update titles in Settings/Update and Security/Windows Update/Update history is now announced.
@@ -462,7 +462,7 @@ Renamed to Windows App Essentials but things remain the same.
 ## Version 17.03
 
 * Initial support for Windows 10 Version 1703 (Creators Update).
-* Improved update download and installation experience: no longer need to respond to a browser window, and no more installation prompts.
+* Improved add-on update download and installation experience: no longer need to respond to a browser window, and no more installation prompts.
 * Improved support for newer style time picker controls found in Creators Update and February 2017 update to Alarms and Clock app.
 * When viewing results from Start search box, NVDA will no longer announce items twice.
 * Removed app modules for Bank of America, TeamViewer Touch, Twitter, and Windows Defender Security Center.
@@ -506,8 +506,8 @@ Renamed to Windows App Essentials but things remain the same.
 
 * NVDA can now recognize UIA live region changed event as name change events.
 * In Start menu, top search suggestion is brailled.
-* NVDA will announce reminder confirmation from Cortana.
 * Position information in context menus is no longer announced.
+* Cortana: NVDA will announce reminder confirmation.
 * Mail and calendar: "edit" and "read-only" are no longer announced.
 * Microsoft Edge: Address bar suggestions are now recognized.
 * Settings: Search status such as announcement of when no results are available are announced.
@@ -516,8 +516,8 @@ Renamed to Windows App Essentials but things remain the same.
 
 * Requires NVDA 2016.3 for optimal experience, and will not run on Windows releases earlier than 7 Service Pack 1 in consideration for users who would like to upgrade to Windows 10.
 * In certain search fields, suggestions will appear as you enter search terms. NVDA will notify you via sound when suggestions appear. You can also use up and down arrow keys to move through suggestions. Examples of this enhancement include search field in Settings app.
-* Fixed a long standing issue where NVDA kept announcing gibberish when you were talking to Cortana.
 * Added support for Mail and Calendar, Maps, MSN Weather, and Windows Store.
+* Cortana: Fixed a long standing issue where NVDA kept announcing gibberish while talking to Cortana.
 * Mail and Calendar: NVDA no longer announces "read-only" for Calendar's appointment name field and Mail's message content.
 * Maps: Fixed an issue where one could not use TAB key to move between controls.
 * MSN Weather: Recognition of tabs and ability to use up and down arrow keys to read forecast for each day (contributed by Derek Riemer).
@@ -529,17 +529,17 @@ Renamed to Windows App Essentials but things remain the same.
 ## Version 16.08 (Anniversary Celebratory Edition)
 
 * Introduced localizations.
-* Added support for new Cortana command Windows+Shift+C).
 * Basic support for Skype Preview (UWP) app.
-* Skype Preview: NVDA will announce who is typing while chatting, and partial return of Control+NVDA+number row commands to read chat history.
+* Cortana: Added support for new Cortana command Windows+Shift+C).
 * Settings: When combo box items are changed, NVDA will no longer announce items multiple times.
+* Skype Preview: NVDA will announce who is typing while chatting, and partial return of Control+NVDA+number row commands to read chat history.
 
 ## Version 16.07
 
 * Initial support for Windows 10 Version 1607 (Anniversary Update).
 * Laid the foundation for localization into other languages.
-* Newer version of Microsoft Edge (part of Anniversary Update) is supported.
-* Cortana listening mode command has changed in Insider build 14383 (it is now Windows+Shift+C).
+* Microsoft Edge: Newer version of Microsoft Edge (part of Anniversary Update) is supported.
+* Cortana: Cortana listening mode command has changed in Insider build 14383 (it is now Windows+Shift+C).
 
 ## Version 16.06
 
