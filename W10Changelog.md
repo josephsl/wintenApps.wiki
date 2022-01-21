@@ -93,6 +93,7 @@ Renamed to Windows App Essentials but things remain the same.
 * Added support for layout invalidated UIA event, used to announce suggestions count changes as search terms are entered.
 * When tracking events, information specific to certain events such as suggestion count for layout invalidated event will be logged separately from general information such as UIA element and Automation Id.
 * Removed additional dialog class names as the only place where it was applicable (Windows Insider Program sign up screen) is no longer a dialog.
+* Modern keyboard: in Windows 11, it is again possible to use the arrow keys to review emojis when emoji panel opens.
 * Settings: in Settings/Update and Security/Recovery/Reset, initial progress messages and content changes are announced even when selective UIA event registration is active.
 * Windows Search/File Explorer: in Windows 11, NVDA will no longer fail to announce suggestion count, caused by the Windows Search executable being renamed.
 
