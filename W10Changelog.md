@@ -35,6 +35,12 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 22.02
+
+* Windows 10: Requires Version 21H1 or later.
+* In Windows 11, microphone mute status is announced from anywhere when Windows+Alt+K is pressed.
+* Notepad (Windows 11 preview): Provided that status bar is checked from View menu, NVDA will no longer announce status bar information such as line number from places other than documetn edit window.
+
 ## Version 22.01
 
 * Transferred layout invalidated event tracking and logging to Event Tracker add-on.
