@@ -6,7 +6,7 @@ Note: originally called Windows 10 App Essentials, this add-on was renamed to Wi
 
 ## Supported Windows releases
 
-For each Windows release, Windows App Essentials provides support for at least twelve months except Windows Insider Preview where the add-on supports latest build.
+For each Windows release, Windows App Essentials provides support for at least twelve months except Windows Insider Preview where the add-on supports latest build. Windows Server support duration is tied to client releases (for example, Windows Server 2019 support duration is tied to Windows 10 Version 1809) whether or not client and server releases have the same build. Windows Enterprise LTSC (long-term servicing channel), as well as Windows Server Core and semi-annual channel server releases are not supported.
 
 ### Windows 10
 
@@ -14,17 +14,17 @@ Also corresponds to Windows 10 App Essentials era. The add-on supports a given W
 
 * Version 1507 (build 10240): September 2015-November 2016
 * Version 1511 (build 10586): December 2015-June 2017
-* Version 1607 (build 14393): July 2016-December 2017
+* Version 1607 and Windows Server 2016 (build 14393): July 2016-December 2017
 * Version 1703 (build 15063): March 2017-June 2018
 * Version 1709 (build 16299): August 2017-January 2019
 * Version 1803 (build 17134): March 2018-July 2019
-* Version 1809 (build 17763): September 2018-January 2020
+* Version 1809 and Windows Server 2019 (build 17763): September 2018-January 2020
 * Version 1903 (build 18362): March 2019-June 2020
 * Version 1909 (build 18363): August 2019-January 2021
 * Version 2004 (build 19041): February 2020-July 2021
 * Version 20H2 (build 19042): August 2020-January 2022
 * Version 21H1 (build 19043): March 2021-present
-* Version 21H2 (build 19044/Windows 10, 20348/Server 2022): August 2021-present
+* Version 21H2 and Windows Server 2022 (build 19044/Windows 10, 20348/Server 2022): August 2021-present
 * Version final: TBD-October 2025
 
 ### Windows 11
@@ -89,7 +89,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 Renamed to Windows App Essentials but things remain the same.
 
-* Initial support for Windows 10 Version 21H2 (November 2021 Update), unofficial support for Windows Server 2022. These two releases have different build numbers.
+* Initial support for Windows 10 Version 21H2 (November 2021 Update) and Server 2022. These two releases have different build numbers.
 * Requires Windows 10 Version 20H2 or later.
 * Experimental support for Windows 11 Version 21H2 (RTM), not to be confused with Windows 10 Version 21H2.
 * In Windows 11, NVDA will no longer announce "pane" when switching between programs.
@@ -315,7 +315,7 @@ Renamed to Windows App Essentials but things remain the same.
 
 ## Version 18.09
 
-* Initial support for Windows 10 Version 1809 (October 2018 Update).
+* Initial support for Windows 10 Version 1809 (October 2018 Update) and Server 2019.
 * Add-on update channel selection is no longer possible in preparation for allowing Add-on Updater (proof of concept) and NVDA to check for add-on updates in the future. To switch channels, visit NVDA Community Add-ons website, go to "Windows 10 App Essentials", and download appropriate version.
 
 ## Version 18.08 (Happy Third Birthday, Windows 10)
@@ -543,7 +543,7 @@ Renamed to Windows App Essentials but things remain the same.
 
 ## Version 16.07
 
-* Initial support for Windows 10 Version 1607 (Anniversary Update).
+* Initial support for Windows 10 Version 1607 (Anniversary Update) and Server 2016.
 * Laid the foundation for localization into other languages.
 * Microsoft Edge: Newer version of Microsoft Edge (part of Anniversary Update) is supported.
 * Cortana: Cortana listening mode command has changed in Insider build 14383 (it is now Windows+Shift+C).
