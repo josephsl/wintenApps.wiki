@@ -192,7 +192,7 @@ Renamed to Windows App Essentials but things remain the same.
 ## Version 20.02
 
 * Initial support for Windows 10 Version 2004 (May 2020 Update).
-* Requires Windows 10 Version 1903 or later.
+* Requires Windows 10 Version 1903 or later, end of support for Server 2019 from the add-on.
 * Removed app modules for Feedback Hub, File Explorer, Microsoft Edge (EdgeHTML and emergency Chromium based), Search App in 20H1, Shell Experience Host, and Text Input Host/Modern keyboard in 20H1. For 20H1 apps, NVDA itself includes them.
 * Removed submenu detection and position announcement workaround for various apps for consistency with recent Windows 10 and app changes.
 
@@ -391,7 +391,7 @@ Renamed to Windows App Essentials but things remain the same.
 
 ## Version 18.01
 
-* Requires Windows 10 Version 1703 or later.
+* Requires Windows 10 Version 1703 or later, end of support for Server 2016 from the add-on.
 * Calculator: In various parts of Calculator (such as unit converter), NVDA will now announce results as soon as values are entered.
 * Modern keyboard: Fixed double speaking of hardware input suggestions in build 17063.
 * Settings: More information (especially information pertaining to updates in build 17063) are announced.
