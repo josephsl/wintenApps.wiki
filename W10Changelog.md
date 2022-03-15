@@ -35,6 +35,22 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 22.03
+
+* NVDA 2021.3 or later is required, more so for security (NVDA 2021.3.3 is advised).
+* Various features and fixes that were included with the add-on are now part of NVDA. These include announcing search suggestion count in apps such as Settings and Microsoft Store and "pane" no longer being announced when switching between apps in Windows 11.
+* Installing and using the add-on on Windows Insider Preview builds between 20348 (Server 2022) and 22000 (Windows 11) is no longer supported.
+* Removed the warning message when installing the add-on on Windows Server systems as the add-on is better optimized for Windows 10/11 client systems.
+* Removed deprecated XAML heading detection feature.
+* Removed the debug tone heard when UIA notification events come from background apps when debug log is on. Use Event Tracker add-on to debug UIA notification events.
+* Removed Start menu size announcement workaround as it is no longer heard in recent Windows 10 releases.
+* UIA drag drop effect property event is now tracked.
+* More information is announced when arranging Start menu tiles or Action center quick actions with Alt+Shift+arrow keys such as potential location of the dragged tile and placement of Action center quick action.
+* Calculator: NvDA will announce results when more commands are performed such as pressing equals (=) key and performing operations in scientific calculator mode such as trigonometric operations.
+* Maps: Removed street side view workaround as it is no longer applicable in recent app releases.
+* Modern keyboard: In Windows 11 clipboard history, browse mode will be turned off by default, designed to let NVDA announce clipboard history entry menu items.
+* Settings: In Windows 10, update history items no longer include installation status to align with Windows 11.
+
 ## Version 22.02
 
 * Windows 10: Requires Version 21H1 or later.
