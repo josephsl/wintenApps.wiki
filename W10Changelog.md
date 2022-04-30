@@ -35,6 +35,12 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 22.05
+
+* NVDA will once again announce search result details in Start menu.
+* In Windows 11, Taskbar items and other user interface controls can be detected properly when using mouse and/or touch interaction.
+* Settings: In Windows 10, NVDA will interupt speech and report updates to Windows Update status as download and install progresses. This may result in speech interruption when navigating Settings app while updates are being downloaded and installed.
+
 ## Version 22.03
 
 * NVDA 2021.3 or later is required, more so for security (NVDA 2021.3.3 is advised).
@@ -46,6 +52,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 * Removed Start menu size announcement workaround as it is no longer heard in recent Windows 10 releases.
 * UIA drag drop effect property event is now tracked.
 * More information is announced when arranging Start menu tiles or Action center quick actions with Alt+Shift+arrow keys such as potential location of the dragged tile and placement of Action center quick action.
+* NVDA will no longer repeat text output in Windows Terminal 1.12.10733 and later.
 * Calculator: NvDA will announce results when more commands are performed such as pressing equals (=) key and performing operations in scientific calculator mode such as trigonometric operations.
 * Maps: Removed street side view workaround as it is no longer applicable in recent app releases.
 * Modern keyboard: In Windows 11 clipboard history, browse mode will be turned off by default, designed to let NVDA announce clipboard history entry menu items.
