@@ -62,7 +62,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 * Windows 10: Requires Version 21H1 or later.
 * In Windows 11 Insider Preview builds, microphone mute status is announced from anywhere when Windows+Alt+K is pressed.
-* Notepad (Windows 11): Provided that status bar is checked from View menu, NVDA will no longer announce status bar information such as line number from places other than documetn edit window.
+* Notepad (Windows 11): Provided that status bar is checked from View menu, NVDA will no longer announce status bar information such as line number from places other than document edit window.
 * Notepad (Windows 11): added support for Notepad version 11.2112. In particular, status bar content is announced in the new release.
 
 ## Version 22.01
