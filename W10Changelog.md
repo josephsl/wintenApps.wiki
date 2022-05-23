@@ -35,6 +35,15 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 22.06
+
+* Added support for Voice access (Windows 11 Version 22H2 preview).
+* Initial support for Suggested Actions presented by modern keyboard (Windows 11 Insider Preview).
+* Modern keyboard: In Insider Preview build 25115, NVDA will announce suggested actions when compatible data such as phone numbers is copied to the clipboard.
+* Notepad (Windows 11): Removed text repetition fix as it is resolved in Notepad 11.2203.
+* Notepad (Windows 11): Fixed a regression introduced in add-on 22.05 where NVDA did nothing or played error tones when trying to read status bar text.
+* Voice access: NVDA will announce microphone toggle status when pressing Space or Enter keys while focused on microphone button.
+
 ## Version 22.05
 
 * NVDA will once again announce search result details in Start menu.
