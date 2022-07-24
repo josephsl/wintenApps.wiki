@@ -38,11 +38,20 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 22.08 (Crossroads)
+
+* Added support for automatic add-on updates feature from Add-on Updater add-on. In particular, the add-on will not install if using unsupported Windows releases.
+* Event debug log for events added by this add-on (drag complete, drag drop effect, drop target dropped) are logged from event handlers themselves rather than  through a dedicated method. This makes debug log for events more concise.
+* Microsoft Solitaire Collection: In version 4.13 and later, NVDA will announce card (suit and rank) labels provided by the app itself. As a result, support for Solitaire Collection is deprecated and will be removed in a future add-on release.
+* Modern keyboard: Added support for Suggested Actions backported to build 22622 (Windows 11 22H2 beta).
+* Settings: In Windows 11 22H2 and later, NVDA will announce the name of the update being downloaded from Windows Update. This works best with selective UIA event registration off, but if this setting is enabled, move to updates list as soon as it appears so NVDA can detect and announce update progress.
+* Settings: In newer Windows 11 21H2 releases, optional update title will be announced if shown.
+
 ## Version 22.07
 
 * Initial support for Windows 11 Version 22H2 (2022 update), including beta build 22622.
 * In Windows 10, NVDA will present a list of supported releases when attempting to install the add-on on unsupported Windows 10 releases. Currently supported releases are Windows 10 21H1 (19043), 21H2 (19044), and Server 2022 (20348). Consequently, installing and using the add-on on Windows Insider Preview builds earlier than 20348 is no longer supported unless Windows 10 feature updates are released from these builds.
-* Mail: Table navigation commands for mail items is deprecated and will be removed in a future release.
+* Mail: Table navigation commands for mail items is deprecated and will be removed in a future add-on release.
 
 ## Version 22.06
 
