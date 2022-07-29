@@ -25,7 +25,7 @@ Also corresponds to Windows 10 App Essentials era. The add-on supports a given W
 * Version 20H2 (build 19042): August 2020-January 2022
 * Version 21H1 (build 19043): March 2021-August 2022
 * Version 21H2 and Windows Server 2022 (build 19044/Windows 10, 20348/Server 2022): August 2021-June 2023
-* Version 22H2 (build 19045): under development
+* Version 22H2 (build 19045): August 2022-TBD
 * Version final: TBD-October 2025
 
 ### Windows 11
