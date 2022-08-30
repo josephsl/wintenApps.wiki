@@ -38,6 +38,15 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 22.09
+
+* NVDA 2022.2 or later is required, more so for security (2022.2.2 or later is recommended).
+* Windows 10: Requires Version 21H2 or later.
+* Various features and fixes that were included with the add-on are now part of NVDA. NVDA 2022.1 include support for Windows 11 Calculator, announcing history and memory items in Windows 10 Calculator, fixing inability to use arrow keys to review emojis in Windows 11 emoji panel, and resolving text output repetition in Windows Terminal 1.12.10733 and later. NVDA 2022.2 include announcing more results including scientific mode command results in Calculator, announcing search result details in Start menu again, detecting Windows 11 UI elements when interacting with mouse and/or touch, and announcing status bar in Windows 11 Notepad if shown.
+* Removed app modules for Windows 10 and 11 Calculator, Mail, Microsoft Solitaire Collection, and Windows 11 Notepad. NVDA includes Calculator and Notepad app modules, removed table navigation commands for mail items from Mail app module, and cards are labeled in Solitaire Collection.
+* The list of supported releases is also shown on Windows 11 systems when attempting to install the add-on on unsupported releases. Currently supported releases are 21H2 (22000), 22H2 (22621/22622 beta), and Windows Insider builds above 25000.
+* Item status changes are announced in more apps including Visual Studio Community 2022.
+
 ## Version 22.08 (Crossroads)
 
 * Initial support for Windows 10 Version 22H2 (September 2022 Update), not to be confused with Windows 11 Version 22H2.
