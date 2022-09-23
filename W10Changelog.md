@@ -38,6 +38,15 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 22.10
+
+* The following UIA property changes are recognized: drag is grabbed (recognized as a distinct state), drop target effect.
+* UIA drag start/cancel/complete events are recognized once again, this time as a state change events.
+* NVDA will announce "dragging" when dragging certain items such as when arranging Windows 10 Start menu tiles by pressing Alt+Shift+arrow keys.
+* Drop target dropped UIA event is removed. As a result, NVDA will no longer announce position of the newly dragged item by faking focus events once drag and drop operation completes, replaced by announcing drag drop and drop target effects while drag and drop is in progress.
+* Debug logging for drag and drop events is now handled by Event Tracker add-on, more so if using NVDA 2022.4.
+* Due to verbosity issues, item status change announcements in more apps has been removed.
+
 ## Version 22.09
 
 * NVDA 2022.2 or later is required, more so for security (2022.2.2 or later is recommended).
