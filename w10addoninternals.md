@@ -2,7 +2,7 @@
 
 Author: Joseph Lee
 
-Revision: June 2022
+Revision: October 2022
 
 Note: originally called Windows 10 App Essentials, the add-on was renamed to Windows App Essentials in 2021 with the introduction of Windows 11. Parts of this document will refer to the original add-on name or Windows 10.
 
@@ -79,7 +79,7 @@ This article will sometimes reference add-on update feature, which is gone in 20
 
 ### Special note on feature updates support on Windows 10 and later
 
-Windows App Essentials add-on supports a given Windows feature update (release) for at least one year. In addition, it comes with support for features found in Windows Insider Preview (WIP) builds, including features that may not appear in subsequent feature updates.
+Windows App Essentials add-on supports a given Windows feature update (release) for at least one year and no more than end of consumer level support (Home, Pro, Pro for Workstations). In addition, it comes with support for features found in Windows Insider Preview (WIP) builds, including features that may not appear in subsequent feature updates.
 
 ## Fun with UI Automation
 
@@ -102,6 +102,7 @@ Other useful information exposed by UIA elements are:
 * Localized control type: a role type text that should be spoken by screen readers in different languages.
 * Controller for: a list (array) of controls that this element manipulates when performing actions such as search suggestions (explained below).
 * ARIA properties: a map of ARIA properties such as role description, mostly encountered in Microsoft Edge elements.
+* Pattern: one or more actions the element supports or can be manipulated by users. These can include selection, drag, legacy MSAA (IAccessible) patterns and so on.
 
 ### UIA events
 
@@ -118,6 +119,7 @@ The Windows App Essentials add-on includes the following additions, fixes and wo
 * Providing more meaningful labels for certain controls such as update history in Settings/Update and Security/Windows Update, sensitive to changes in Insider Preview builds.
 * Announcing tooltips from universal apps, incorporated into NVDA 2019.3.
 * Recognizing dialogs powered by XAML and various frameworks. Since NVDA 2018.3, NVDA itself takes care of this in most situations.
+* Announcements on accessible (keyboard based) drag and drop if the element supports it. These include rearranging tiles in Windows 10 Start menu, reordering virtual desktops in Windows 11 task view, and other places where drag and drop operations are possible.
 
 We'll meet various UIA controls and workarounds throughout this article.
 
@@ -197,7 +199,7 @@ The Windows App Objects global plugin also has ability to track UIA events for c
 * For item status event, new item status text.
 * For state change event, current element state.
 
-For notification events, NVDA records event parameters from the event handler method itself. The bulk of event tracking routine was split into an appropriately named Event Tracker add-on in 2021.
+For notification events, NVDA records event parameters from the event handler method itself. The bulk of event tracking routine was split into an appropriately named Event Tracker add-on in 2021, with the add-on level event logging removed in 2022 in favor of letting individual events record debugging information.
 
 #### Looping selectors
 
@@ -221,12 +223,23 @@ In old add-on releases, NVDA would consult a list of known dialog class names in
 
 #### Drag and drop events
 
-Some controls allow draggin and dropping items using keyboard commands. This is used when rearranging Start menu tiles, moving Action Center items around, and reordering virtual desktops in Windows 11. This is done by pressing Alt+Shift+left or right arrow keys.
+Some controls allow dragging and dropping items using keyboard commands. This is used when rearranging Start menu tiles, moving Action Center items around, and reordering virtual desktops in Windows 11. This is done by pressing Alt+Shift+left or right arrow keys.
 
-The controls listed above raise UIA drag and drop events, equivalent to mouse drag/drop events. Up to six UIA events are defined to notify UIA clients such as NVDA when drag or drop operation starts, is happening, or items were dragged or dropped. Of these, NVDA listens to the following events to announce new location of the just dragged item:
+The controls listed above raise UIA drag and drop events, equivalent to mouse drag/drop events. Up to six UIA events and six properties are defined to notify UIA clients such as NVDA when drag or drop operation starts, is happening, or items were dragged or dropped, as well as announcing drag and drop effects. Of these, NVDA listens to the following events to announce new location of the just dragged item:
 
+* Drag start: raised by the item itself when it is about to be dragged somewhere.
+* Drag cancel: raised by the item itself when drag operation is somehow canceled.
 * Drag complete: raised by the item itself when it is dragged somewhere.
-* Drop target dropped: a container such as a list notifies UIA clients if an item inside it is dragged to a new position.
+
+The drag start/cancel/complete events are mapped to state change events as these cause the item to be dragged to set "is grabbed" property flag (set to True while the item is being dragged). An additional property, "grabbed items", is used if dragging and dropping multiple items at once. While items are being dragged, drag drop effect(s) property (effect and effects properties, that is) is used to record effect(s) of dragging the current item to somewhere.
+
+In addition, UIA defines the following events not tracked by NVDA:
+
+* Drop target enter: a container such as a list notifies UIA clients if the item about to be dragged enters a target area.
+* Drop target leave: a container such as a list notifies UIA clients if the dragged item leaves the target area.
+* Drop target dropped: a container such as a list notifies UIA clients if an item inside it is dragged to the target position.
+
+But NVDA does track drop target effect(s) property (effect and effects properties, that is) as the effect(s) text describes where the dragged item is going while being dragged. Unlike drag drop effect(s) property, drop target effect(s) text comes from the drop target (element that allows an item to be dragged), not by the dragged item itself.
 
 ## App modules for universal apps
 
