@@ -33,10 +33,19 @@ Also corresponds to Windows 10 App Essentials era. The add-on supports a given W
 Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on name with the introduction of Windows 11. The add-on supports a given Windows 11 feature update for at least 18 months.
 
 * Version 21H2 (build 22000): October 2021-September 2023
-* Version 22H2 (build 22621/release, 22622/beta): July 2022-September 2024
+* Version 22H2 (build 22621/release, 22622/22623/beta): July 2022-September 2024
 * Version 23H2: under development
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
+
+## Version 22.11
+
+* Transferred Word 365 formatting announcement fix to Office Desk add-on.
+* The ability to toggle UIA notification announcements from apps such as Calculator via "Report notifications" setting found in NVDA's object presentation settings panel is deprecated and will be removed in a future add-on release.
+* Removed microphone toggle announcement from everywhere except File Explorer in Windows 11 22H2 and later. As a workaround, minimize all apps and then press Alt+Windows+K to toggle microphone status.
+* In Windows 11, NVDA will announce search highlights in Start menu when it opens.
+* Modern keyboard: Suggested Actions is now part of Windows 11 22H2 Moment 1 (enabled in build 22621).
+* People: Recognizing contacts search field and suggestions are deprecated and will be removed in a future add-on release as NVDA 2023.1 will provide a more generic support for search suggestions in more apps such as People app.
 
 ## Version 22.10
 
