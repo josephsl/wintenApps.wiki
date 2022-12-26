@@ -38,6 +38,15 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 23.01
+
+* NVDA 2022.3 or later is required.
+* Removed app module for People app.
+* Removed the ability to toggle UIA notification announcements from apps such as Calculator via "Report notifications" setting found in NVDA's object presentation settings panel.
+* In Windows 11 22H2 Moment 2, redesigned system tray overflow area can be detected properly when using mouse and/or touch interaction.
+* NVDA will record processor architecture for the current Windows installation (x86/32-bit, AMD64, ARM64) in the log when the add-on starts.
+* Maps: NVDA will no longer interrupt speech when focused on items other than the map control in some cases.
+
 ## Version 22.12
 
 * Supported releases and builds across Windows 10 and 11 will be displayed if attempting to install the add-on on unsupported Windows releases including releases earlier than 10 and unsupported feature updates.
