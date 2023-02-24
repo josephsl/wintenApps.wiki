@@ -61,7 +61,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 ## Version 22.12
 
 * Supported releases and builds across Windows 10 and 11 will be displayed if attempting to install the add-on on unsupported Windows releases including releases earlier than 10 and unsupported feature updates.
-* Removed most of Windows version detection code from WinAppObjs global plugin as it was ineffective in preventing the add-on from running in unsupported Windows releases.
+* Removed most Windows version detection code from WinAppObjs global plugin as it was ineffective in preventing the add-on from running in unsupported Windows releases.
 * Windows 11: If running on 22H2 beta builds (22622/22623), NVDA will recognize this fact and record this information in the log.
 * Windows 11 22H2 beta: Requires build 22623.
 * Transferred virtual desktop switch announcement from WinAppObjs global plugin to CSRSS (client/server runtime subsystem) ap module as announcements come from CSRSS.
