@@ -38,6 +38,14 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 23.03
+
+* Added type information to more areas of the add-on source code.
+* Windows 11: NVDA will no longer appear to do nothing or play error tones when using the mouse to review taskbar items at the cost of not announcing position information sometimes.
+* Windows 11: NVDA will no longer record information on 22H2 beta builds.
+* MSN Weather: Removed "no more weather data" message when arrowing up and down from weather items list.
+* Notepad (Windows 11): NVDA will no longer say "back" when retrieving status bar contents in Notepad 11.2301 and later, particularly after opening and closing Notepad settings (Alt+S).
+
 ## Version 23.02
 
 * NVDA 2022.4 or later is required.
