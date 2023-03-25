@@ -38,6 +38,11 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 23.04
+
+* Calculator: Portable NVDA will no longer appear to do nothing or play error tones when using calculator in compact overlay mode (Alt+up arrow from standard calculator mode).
+* Maps: Map location beeps feature is deprecated and will be removed from a future release of this add-on in favor of Object Location Tones add-on.
+
 ## Version 23.03
 
 * Added type information to more areas of the add-on source code.
