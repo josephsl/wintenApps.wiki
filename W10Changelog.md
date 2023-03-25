@@ -33,7 +33,7 @@ Also corresponds to Windows 10 App Essentials era. The add-on supports a given W
 Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on name with the introduction of Windows 11. The add-on supports a given Windows 11 feature update for at least 18 months.
 
 * Version 21H2 (build 22000): October 2021-September 2023
-* Version 22H2 (build 22621/release, 22622/22623/beta): July 2022-September 2024
+* Version 22H2 (build 22621/release, 22622/22623/22624/beta): July 2022-September 2024
 * Version 23H2: under development
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
