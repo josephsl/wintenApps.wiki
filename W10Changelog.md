@@ -48,7 +48,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 ## Version 23.04
 
-* Split add-on dev channel into dev and beta channels, the former designed to test features that are experimental and may not come to stable releases, the latter designed to test changes destined for stable add-on release.
+* Split add-on dev channel into dev and beta channels, the former designed to test features that are experimental and may not come to stable releases, the latter designed to test changes destined for stable add-on releases.
 * Calculator: Portable NVDA will no longer appear to do nothing or play error tones when using calculator in compact overlay mode (Alt+up arrow from standard calculator mode).
 * Maps: Map location beeps feature is deprecated and will be removed from a future release of this add-on in favor of Object Location Tones add-on.
 
