@@ -38,6 +38,14 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 23.06
+
+* NVDA 2023.1 or later is required.
+* Windows 10: Requires Version 22H2, end of support for Server 2022 from the add-on.
+* Various features and fixes that were included with the add-on are now part of NVDA. These include announcing search highlights in Windows 11 Start menu, recognizing search fields and suggestions in more apps such as People, mouse and touch interaction in Windows 11 22H2 Open With dialog and Moment 2 system tray overflow window, and disabling browse mode in Windows 11 clipboard history.
+* Modern keyboard: Removed Windows 10 emoji panel navigator object workaround after selecting emoji/kaomoji/symbols categories.
+* Settings: Removed developer mode label workaround in Windows 10.
+
 ## Version 23.04
 
 * Split add-on dev channel into dev and beta channels, the former designed to test features that are experimental and may not come to stable releases, the latter designed to test changes destined for stable add-on release.
