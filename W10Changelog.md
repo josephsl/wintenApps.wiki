@@ -46,11 +46,16 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 * Modern keyboard: Removed Windows 10 emoji panel navigator object workaround after selecting emoji/kaomoji/symbols categories.
 * Settings: Removed developer mode label workaround in Windows 10.
 
+## Version 23.05
+
+* File Explorer: Removed empty folder announcement feature due to a critical bug that cannot be resolved easily.
+* Maps: Removed map location beeps feature in favor of Object Location Tones add-on.
+
 ## Version 23.04
 
 * Split add-on dev channel into dev and beta channels, the former designed to test features that are experimental and may not come to stable releases, the latter designed to test changes destined for stable add-on releases.
 * Calculator: Portable NVDA will no longer appear to do nothing or play error tones when using calculator in compact overlay mode (Alt+up arrow from standard calculator mode).
-* Maps: Map location beeps feature is deprecated and will be removed from a future release of this add-on in favor of Object Location Tones add-on.
+* Maps: Map location beeps feature is deprecated and will be removed in a future add-on release in favor of Object Location Tones add-on.
 
 ## Version 23.03
 
