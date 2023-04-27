@@ -25,8 +25,7 @@ Also corresponds to Windows 10 App Essentials era. The add-on supports a given W
 * Version 20H2 (build 19042): August 2020-January 2022
 * Version 21H1 (build 19043): March 2021-August 2022
 * Version 21H2 and Windows Server 2022 (build 19044/Windows 10, 20348/Server 2022): August 2021-May 2023
-* Version 22H2 (build 19045): August 2022-April 2024
-* Version final: TBD-October 2025
+* Version 22H2/final (build 19045): August 2022-October 2025
 
 ### Windows 11
 
@@ -41,7 +40,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 ## Version 23.06
 
 * NVDA 2023.1 or later is required.
-* Windows 10: Requires Version 22H2, end of support for Server 2022 from the add-on.
+* Windows 10: Requires Version 22H2, end of support for Server 2022 from the add-on. For Windows 10, Version 22H2 is the final feature update.
 * Various features and fixes that were included with the add-on are now part of NVDA. These include announcing search highlights in Windows 11 Start menu, recognizing search fields and suggestions in more apps such as People, mouse and touch interaction in Windows 11 22H2 Open With dialog and Moment 2 system tray overflow window, and disabling browse mode in Windows 11 clipboard history.
 * Modern keyboard: Removed Windows 10 emoji panel navigator object workaround after selecting emoji/kaomoji/symbols categories.
 * Settings: Removed developer mode label workaround in Windows 10.
@@ -123,7 +122,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 ## Version 22.08 (Crossroads)
 
-* Initial support for Windows 10 Version 22H2 (2022 Update), not to be confused with Windows 11 Version 22H2.
+* Initial support for Windows 10 Version 22H2 (2022 Update), not to be confused with Windows 11 Version 22H2. For Windows 10, this is the final feature update.
 * Added support for automatic add-on updates feature from Add-on Updater add-on. In particular, the add-on will not install if using unsupported Windows releases.
 * Event debug log for events added by this add-on (drag complete, drag drop effect, drop target dropped) are logged from event handlers themselves rather than  through a dedicated method. This makes debug log for events more concise.
 * Microsoft Solitaire Collection: In version 4.13 and later, NVDA will announce card (suit and rank) labels provided by the app itself. As a result, support for Solitaire Collection is deprecated and will be removed in a future add-on release.
