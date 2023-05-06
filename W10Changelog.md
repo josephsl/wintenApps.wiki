@@ -49,6 +49,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 * File Explorer: Removed empty folder announcement feature due to a critical bug that cannot be resolved easily.
 * Maps: Removed map location beeps feature in favor of Object Location Tones add-on.
+* Settings: NVDA will announce Windows Update status changes in Windows 11 21H2.
 
 ## Version 23.04
 
