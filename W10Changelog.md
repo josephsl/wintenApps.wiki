@@ -40,9 +40,12 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 ## Version 23.06
 
 * NVDA 2023.1 or later is required.
-* Windows 10: Requires Version 22H2, end of support for Server 2022 from the add-on. For Windows 10, Version 22H2 is the final feature update.
+* Windows 10: Requires Version 22H2, end of support for Server 2022 from the add-on. Version 22H2 is the final feature update.
 * Various features and fixes that were included with the add-on are now part of NVDA. These include announcing search highlights in Windows 11 Start menu, recognizing search fields and suggestions in more apps such as People, mouse and touch interaction in Windows 11 22H2 Open With dialog and Moment 2 system tray overflow window, and disabling browse mode in Windows 11 clipboard history.
+* NVDA will announce virtual desktop names before announcing focus changes, notably when opening and switching between virtual desktops.
+* When attempting to install the add-on on unsupported Windows builds, NVDA will present supported releases with higher build numbers.
 * Modern keyboard: Removed Windows 10 emoji panel navigator object workaround after selecting emoji/kaomoji/symbols categories.
+* MSN Weather: Due to app changes, dedicated commands to review forecast item content using up and down arrow keys are removed. Use browse mode commands to read forecast content in app version 4.53.51095 and later.
 * Settings: Removed developer mode label workaround in Windows 10.
 
 ## Version 23.05
