@@ -133,7 +133,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 ## Version 22.08 (Crossroads)
 
-* Initial support for Windows 10 Version 22H2 (2022 Update), not to be confused with Windows 11 Version 22H2. For Windows 10, this is the final feature update.
+* Initial support for Windows 10 Version 22H2 (2022 Update), not to be confused with Windows 11 Version 22H2. This is the final Windows 10 feature update.
 * Added support for automatic add-on updates feature from Add-on Updater add-on. In particular, the add-on will not install if using unsupported Windows releases.
 * Event debug log for events added by this add-on (drag complete, drag drop effect, drop target dropped) are logged from event handlers themselves rather than  through a dedicated method. This makes debug log for events more concise.
 * Microsoft Solitaire Collection: In version 4.13 and later, NVDA will announce card (suit and rank) labels provided by the app itself. As a result, support for Solitaire Collection is deprecated and will be removed in a future add-on release.
