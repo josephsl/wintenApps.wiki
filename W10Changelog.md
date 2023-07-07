@@ -41,6 +41,8 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 * Removed app module for Maps.
 * Taskbar enhancements such as position announcements when reviewing (Windows 10 and 11) and rearranging items (Windows 11) are deprecated and will be removed in a future add-on release.
+* NVDA will once again present list of supported Windows releases if attempting to install the add-on on unsupported Windows releases.
+* Cortana: To be replaced by Windows Copilot with the interface powered by Microsoft Edge. As a result, announcing Cortana responses is deprecated and will be removed in a future add-on release.
 * Maps: Removed focus announcement workaround seen when reviewing app menu items.
 * MSN Weather: Tab control role reclassification is deprecated and will be removed in a future add-on release.
 
