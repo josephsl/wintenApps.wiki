@@ -37,6 +37,13 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 23.08 (scaling up and down)
+
+* Windows 11: Requires Version 22H2 or later.
+* Removed app module for MSN Weather.
+* MSN Weather: Removed tab control role reclassification.
+* Settings: Removed early progress and message announcements workaround in Settings/Update and Security (System in Windows 11)/Recovery/Reset as NVDA can announce these messages regardless of selective UIA event registration setting.
+
 ## Version 23.07
 
 * Removed app module for Maps.
