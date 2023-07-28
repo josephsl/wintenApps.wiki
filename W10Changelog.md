@@ -41,7 +41,9 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 ## Version 23.08 (scaling up and down)
 
 * Windows 11: Requires Version 22H2 or later.
-* Removed app module for MSN Weather.
+* Removed app modules for CSRSS and MSN Weather.
+* Removed Windows 10 and 11 taskbar item enhancements such as announcing position information when reviewing (Windows 10 and 11) and rearranging items (Windows 11). These were emulated changes for features introduced and then removed in Insider Preview builds.
+* CSRSS: Transferred virtual desktop switch announcement from CSRSS app module to WinApObjs global plugin to align with recent NVDA source code changes.
 * MSN Weather: Removed tab control role reclassification.
 
 ## Version 23.07
