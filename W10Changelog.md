@@ -38,6 +38,12 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 23.09 (from Cortana to Copilot)
+
+* Removed app module for Cortana.
+* Cortana:  Deprecated and replaced by Windows Copilot with the interface powered by Microsoft Edge. As a result, textual responses from Cortana will no longer be announced.
+* Modern keyboard/Voice Access (Windows 11 22H2 and later): When "correct that" voice command is issued, NVDA will announce appearance of dictation suggestions instead of just announcing the selected text.
+
 ## Version 23.08 (scaling up and down)
 
 * Windows 11: Requires Version 22H2 or later.
