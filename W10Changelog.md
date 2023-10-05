@@ -38,6 +38,13 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 23.10
+
+* NVDA 2023.2 or later is required.
+* Various features and fixes that were included with the add-on are now part of NVDA. These include virtual desktop switch announcements, announcing tab switches in Notepad (Windows 11) and File Explorer (Windows 11 22H2), Windows 11 IME interface support in modern keyboard, and anouncing expressions in Calculator compact overlay mode when using portable NVDA.
+* Removed support for automatic add-on updates feature from Add-on Updater add-on with its impending end of life.
+* Changed add-on home page shown on add-on store from community add-ons (addons.nvda-project.org) website to GitHub (github.com/josephsl/wintenapps) repository.
+
 ## Version 23.09 (from Cortana to Copilot)
 
 * Removed app module for Cortana.
