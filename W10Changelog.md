@@ -38,6 +38,12 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 23.11
+
+* Modern keyboard: NVDA will no longer announce focused control twice in some apps after closing Windows 11 clipboard history.
+* Settings: Workarounds related to Windows Update and Windows 11 breadcrumb bar item recognition are deprecated and will be removed in a future add-on release.
+* Voice Access: Microphone button toggle announcement is deprecated and will be removed in a future add-on release.
+
 ## Version 23.10
 
 * NVDA 2023.2 or later is required.
