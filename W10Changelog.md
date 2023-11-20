@@ -6,7 +6,7 @@ Note: originally called Windows 10 App Essentials, this add-on was renamed to Wi
 
 ## Supported Windows releases
 
-For each Windows release, Windows App Essentials provides support for at least twelve months and up to end of consumer support (18 months for Windows 10, two years for Windows 11) except Windows Insider Preview where the add-on supports latest build. Windows Server support duration is tied to client releases (for example, Windows Server 2019 support duration is tied to Windows 10 Version 1809) whether or not client and server releases have the same build. Windows Enterprise LTSC (long-term servicing channel), as well as Windows Server Core and semi-annual channel server releases are not supported.
+For each Windows release, Windows App Essentials provides support for at least twelve months and up to end of consumer support (18 months for Windows 10, two years for Windows 11) except Windows Insider Preview where the add-on supports latest build. Windows Server support duration is tied to client releases (for example, Windows Server 2019 support duration is tied to Windows 10 Version 1809) whether or not client and server releases have the same build. Windows Enterprise LTSC (long-term servicing channel), as well as Windows Server Core and semi-annual and annual container channel server releases are not supported.
 
 ### Windows 10
 
