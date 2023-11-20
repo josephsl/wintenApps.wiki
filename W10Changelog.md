@@ -40,8 +40,8 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 ## Version 23.12
 
-* Removed app module for Voice Access.
 * NVDA 2023.3 or later is required.
+* Removed app module for Voice Access.
 * Settings: Removed update history label workaround and update announcement caching (Windows 10), optional Windows Update label announcement (Windows 10 and 11), and breadcrumb bar item recognition (Windows 11).
 * Voice Access: removed microphone button toggle as announcement can be inaccurate at times and cannot be toggled using object navigation and touch gestures.
 
