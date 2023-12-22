@@ -38,6 +38,15 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version 24.01
+
+As of this release, Windows 10 support features are frozen.
+
+* Reintroduced Calculator app module.
+* Optimized add-on code to use NVDA 2024.1 features and work better with selective UIA event registration.
+* Calculator: NVDA will announce results when pressing Enter with calculations involving identical single digit operands between an operator (for example, 2+2).
+* Settings: NVDA will announce Windows Update progress in Windows Insider canary build 26010 and later.
+
 ## Version 23.12
 
 * NVDA 2023.3 or later is required.
