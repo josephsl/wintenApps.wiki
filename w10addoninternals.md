@@ -2,7 +2,7 @@
 
 Author: Joseph Lee
 
-Revision: August 2023
+Revision: January 2024
 
 Note: originally called Windows 10 App Essentials, the add-on was renamed to Windows App Essentials in 2021 with the introduction of Windows 11. Parts of this document will refer to the original add-on name or Windows 10.
 
@@ -16,7 +16,7 @@ To download the add-on, visit https://addons.nvda-project.org/addons/wintenApps.
 
 Disclaimer: Despite the article text and knowledge that's contained within, I (Joseph Lee, the add-on author) do not work for NV Access nor Microsoft.
 
-Note: some of the features described may change as Windows and NVDA development progresses. As of May 2023 revision, features from NVDA 2023.1 release and recent Windows Insider Preview builds are documented for reference purposes. Also, when refering to Windows releases (in particularly, Windows 10 feature updates), release Id (YYMM/YYHn) is used instead of using marketing label unless specified (for example, 1709 instead of Fall Creators Update, or 20H2 instead of 2009). To account for Windows 11, releases will be denoted as "Windows release YYMM/YYHn" e.g. Windows 10 21H1 for Windows 10 May 2021 Update or Windows 11 22H2 for Windows 11 2022 Update.
+Note: some of the features described may change as Windows and NVDA development progresses. As of January 2024 revision, features from NVDA 2023.3 release and recent Windows Insider Preview builds are documented for reference purposes. Also, when refering to Windows releases (in particularly, Windows 10 feature updates), release Id (YYMM/YYHn) is used instead of using marketing label unless specified (for example, 1709 instead of Fall Creators Update, or 20H2 instead of 2009). To account for Windows 11, releases will be denoted as "Windows release YYMM/YYHn" e.g. Windows 10 21H1 for Windows 10 May 2021 Update or Windows 11 22H2 for Windows 11 2022 Update.
 
 Copyright: Microsoft Windows, Windows API, UI Automation, Microsoft Edge, Universal Windows Platform (UWP) and related technologies are copyright Microsoft Corporation. NVDA is copyright NV Access. Windows App Essentials add-on is copyright 2015-2023 Joseph Lee and contributors, released under GPL 2.
 
@@ -50,7 +50,7 @@ Most significantly, the COVID-19 (Coronavirus Disease 2019) pandemic brought cha
 
 The first Windows 11 Insider Preview build (22000.51) was released on June 28, 2021. The biggest difference from Windows 10 era was how the user interface was presented and coded. For example, Settings app was reorganized, and many File Explorer controls and Shell elements such as buttons on the taskbar are UIA controls. Just like old Windows 10 Insider Preview builds, accessibility regressions were found, the most significant being inability to activate items with shortcut keys in quick menu (Windows+X), resolved a few weeks later.
 
-Just like first Windows 10 Insider Preview build (9841), build 22000 is personal. Although I was disappointed that the main add-on development machine at that time wasn't compatible with Windows 11, Windows 11 preview ran well as a virtual machine. At least this gave me a head start on bringing experimental support for Windows 11 user interface through Windows App Essentials, made easier as I have learned a lot during Windows 10 era. Many add-on snapshots were released days following the availability of the first preview build, and as of time of this writing (August 2023), Windows 11 provides a solid experience for NVDA users.
+Just like first Windows 10 Insider Preview build (9841), build 22000 is personal. Although I was disappointed that the main add-on development machine at that time wasn't compatible with Windows 11, Windows 11 preview ran well as a virtual machine. At least this gave me a head start on bringing experimental support for Windows 11 user interface through Windows App Essentials, made easier as I have learned a lot during Windows 10 era. Many add-on snapshots were released days following the availability of the first preview build, and as of time of this writing (January 2024), Windows 11 provides a solid experience for NVDA users.
 
 ## Purposes of Windows App Essentials
 
@@ -125,7 +125,9 @@ We'll meet various UIA controls and workarounds (including notable changes intro
 
 ## Windows App Objects
 
-Windows App Essentials add-on comes with Windows App Objects (WinAppObjs; formerly Windows 10 Objects or WinTenObjs for short), a global plugin that contains definitions of common controls encountered in Windows and various universal apps. In addition, it includes handlers for some UIA events such as virtual desktop switch announcements, search suggestions, among other things. In older add-on releases, the global plugin was also home for add-on update checks (removed in 2019) and handled more modern controls (most were transferred to NVDA in recent years).
+Windows App Essentials add-on comes with Windows App Objects (WinAppObjs; formerly Windows 10 Objects or WinTenObjs for short), a global plugin that contains definitions of common controls encountered in Windows and various universal apps. In its infancy, this global plugin was home to a variety of event handlers, overlay classes, and workarounds, but its scale has gone down significantly in 2023 when virtual desktops announcement became part of NVDA 2023.2.
+
+Historically, Windows App Objects global plugin included handlers for some UIA events such as virtual desktop switch announcements, search suggestions, among other things. In older add-on releases, the global plugin was also home for add-on update checks (removed in 2019) and handled more modern controls (most were transferred to NVDA in recent years).
 
 ### Source code layout
 
@@ -134,7 +136,7 @@ The main global plugin is housed inside winappObjs.py and is laid out thus:
 1. Usual add-on header such as copyright information.
 2. UIA constants not included in NVDA, including property ID's such as controller for event. Most are now part of NVDA itself.
 3. Classes defining various Windows and universal app controls, including search suggestions, looping selectors and so on. As of 2023, there are no classes defined in the global plugin.
-4. The actual global plugin class, consisting of overlay class finder and tracking routines for various UIA events (only available if NVDA is restarted with debug logging enabled). UIA events definition and tracking became part of Event Tracker in 2022.
+4. The actual global plugin class, consisting of overlay class finder and tracking routines for various UIA events (only available if NVDA is restarted with debug logging enabled). UIA events definition and tracking became part of Event Tracker in 2022. As of 2023, the class includes overlay class finder for detecting UIA dialogs.
 
 ### Startup and shutdown
 
@@ -272,7 +274,7 @@ In addition to Windows App Objects global plugin, the add-on comes with app modu
 4. Workarounds for UIA issues.
 5. Respond to changes in apps, and in at least four occasions, adding aliases due to renamed executable names.
 
-The modules and enhancers/fixers applied are:
+Historically, the following modules and enhancers/fixers were included in the add-on:
 
 * Calculator: selectively announce calculator display.
 * Calendar: suppress read-only state announcement in various controls.
@@ -286,6 +288,8 @@ The modules and enhancers/fixers applied are:
 * Notepad: announcing status bar content in Windows 11 Notepad.
 * People: announcing first suggestion when looking for a contact.
 * Settings: selectively announce various status information, provide correct labels for certain controls.
+
+As of January 2024, only settings and modern keyboard with their enhancers and fixers remain. Therefore, the following sections describe what the add-on did in the past for the most part.
 
 ### Adding useful features in apps
 
@@ -371,13 +375,13 @@ Besides Windows and app changes, changes to NVDA such as incorporating support f
 
 From time to time, these changes are released as development snapshots. This is so that I can gather feedback from testers in hopes of refining changes. At least once a month, changes in development snapshots are sent to a branch used to prepare stable add-on releases, and a stable version is tagged a few days later once final changes such as latest localizations are integrated. The cycle then repeats.
 
-#### Changes in 2021 and refinements in 2022
+#### Changes in 2021 and refinements in 2022 and 2023
 
 One big change in 2021 is milestone-based development. It is still an iterative development process, but I decided to use a quarterly development cycle to isolate long-running features and to focus on other priorities. This is a result of life changes that will reduce add-on development commitments - to reduce focus on add-on maintenance in favor of early planning and initial development, focus on other priorities, and refine the add-on when I have time.
 
-The quarterly milestone process derives from Windows development milestones. As part of Windows development, Microsoft divides development phases into milestones - semesters until 2021, development year from 2022. Each development milestone is named according to a chemical element, specifically named after elements in the periodic table. This is done for Microsoft Azure, but also was adopted for Windows development recently and is designed to set milestones for long-running features. Near the end of a milestone, Microsoft chooses features that will be part of the next release (either a full build or an enablement package) and creates a maintenance branch from these features, with others pushed to the next development milestone for further refinements.
+The quarterly milestone process derives from Windows development milestones. As part of Windows development, Microsoft divides development phases into milestones - semesters until 2021, development year in 2022, returned to semesters in 2023. Each development milestone is named according to a chemical element, specifically named after elements in the periodic table. This is done for Microsoft Azure, but also was adopted for Windows development recently and is designed to set milestones for long-running features. Near the end of a milestone, Microsoft chooses features that will be part of the next release (either a full build or an enablement package) and creates a maintenance branch from these features, with others pushed to the next development milestone for further refinements.
 
-The quarterly development cycle for Windows App Essentials (adopted in June 2021) is named after Windows development milestones, divided into quarters. This was based on semesters in 2021 (two quarters or halves for each semester) and year-based milestones in 2022 (up to four quarters). For example, as of May 2023, the latest development cycle inside Microsoft is "zinc", and the internal development cycle for Windows App Essentials is "zinc3" running from May to September 2023. Each quarter is dedicated to one or more long-running features or themes - for example, "nickel1" (June to September 2021), named after "nickel" development year (formerly a development semester but became a year-long milestone inside Microsoft in 2022), was dedicated to refining Windows 11 support and preparing the add-on for control types refactor from NVDA 2021.2. I tend to do a code sprint early and refine code as time goes on - as of May 2023, "zinc3" milestone is ongoing, mostly involving ending support for Windows 11 21H2. This is just one of the activities I perform as I go on in life (the priority at the moment is graduate school).
+The quarterly development cycle for Windows App Essentials (adopted in June 2021) is named after Windows development milestones, divided into quarters. This was based on semesters in 2021 (two quarters or halves for each semester) and year-based milestones in 2022 (up to four quarters). For example, as of January 2024, the latest development cycle inside Microsoft is "germanium", and the internal development cycle for Windows App Essentials is "gallium1" running from December 2023 to March 2024 (Microsoft's Gallium milestone was immediately followed by Germanium in August 2023). Each quarter is dedicated to one or more long-running features or themes - for example, "nickel1" (June to September 2021), named after "nickel" development year (formerly a development semester but became a year-long milestone inside Microsoft in 2022), was dedicated to refining Windows 11 support and preparing the add-on for control types refactor from NVDA 2021.2. I tend to do a code sprint early and refine code as time goes on - as of December 2023, "gallium1" milestone is ongoing, mostly an optimization quarter. This is just one of the activities I perform as I go on in life (the priority at the moment is graduate school).
 
 In between milestone releases, a dedicated branch is used to backport key changes from the upcoming quarter. These are initially named after a chemical compound or an alloy involving the base element which is the base for the backport branch. For example, a branch named "alnico" (an alloy of aluminum, nickel, and cobalt) is used to backport key changes from "nickel2" to "nickel1" branch. These serve not only as maintenance branches, but also introduce features that will be part of the next milestone release provided that they do not involve massive rewrites such as requiring newer NVDA or Windows releases. Eventually the "alloy" branches are merged into milestone branches such as "nickel1".
 
