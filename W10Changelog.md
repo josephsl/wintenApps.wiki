@@ -38,6 +38,12 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
 
+## Version preview
+
+This section lists changes planned for future add-on releases. Items in this section are not tied to specific releases and may or may not appear in stable add-on releases. See below sections for items included in past stable releases.
+
+* NVDA 2024.1 is required due to massive internal changes including Python 3.11 upgrade that affect this add-on.
+
 ## Version 24.01
 
 As of this release, Windows 10 support features are frozen.
