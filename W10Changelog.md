@@ -10,7 +10,7 @@ For each Windows release, Windows App Essentials provides support for at least t
 
 ### Windows 10
 
-Also corresponds to Windows 10 App Essentials era. The add-on supports a given Windows 10 feature update for at least 12 months.
+Also corresponds to Windows 10 App Essentials era. The add-on supports a given Windows 10 feature update for at least 12 months. Being the final feature update, Windows 10 Version 22H2 is supported until October 2025 (no support for extended security updates).
 
 * Version 1507 (build 10240): September 2015-November 2016
 * Version 1511 (build 10586): December 2015-June 2017
@@ -222,7 +222,7 @@ As of this release, Windows 10 support features are frozen.
 * UIA drag drop effect property event is now tracked.
 * More information is announced when arranging Start menu tiles or Action center quick actions with Alt+Shift+arrow keys such as potential location of the dragged tile and placement of Action center quick action.
 * NVDA will no longer repeat text output in Windows Terminal 1.12.10733 and later.
-* Calculator: NvDA will announce results when more commands are performed such as pressing equals (=) key and performing operations in scientific calculator mode such as trigonometric operations.
+* Calculator: NVDA will announce results when more commands are performed such as pressing equals (=) key and performing operations in scientific calculator mode such as trigonometric operations.
 * Maps: Removed street side view workaround as it is no longer applicable in recent app releases.
 * Modern keyboard: In Windows 11 clipboard history, browse mode will be turned off by default, designed to let NVDA announce clipboard history entry menu items.
 * Settings: In Windows 10, update history items no longer include installation status to align with Windows 11.
@@ -242,7 +242,7 @@ As of this release, Windows 10 support features are frozen.
 * Removed app modules for File Explorer and Microsoft Store as Store version 2 (Windows 10/11) provides better support for download progress announcements without using the app module.
 * Added support for Windows 11 Notepad.
 * File Explorer: Due to compatibility issues with other add-ons, File Explorer app module was removed which may cause increased verbosity when switching between apps in Windows 11. The fix for "pane" announcement issue when switching apps is not affected.
-* Notepad (Windows 11 preview): NVDA will announce status items such as line and column information when report status bar command (NVDA+End in desktop layout, NvDA+Shift+End in laptop layout) is performed.
+* Notepad (Windows 11 preview): NVDA will announce status items such as line and column information when report status bar command (NVDA+End in desktop layout, NVDA+Shift+End in laptop layout) is performed.
 * Notepad (Windows 11 preview): NVDA will no longer announce entered text when pressing Enter key from the document.
 * Settings: In Windows 11, breadcrumb bar items are properly recognized.
 
@@ -264,7 +264,7 @@ As of this release, Windows 10 support features are frozen.
 * Removed support for pre-refactor control types module contents in NVDA 2021.1 or earlier. Consequently, roles and states from refactored control types package are used.
 * The Windows 11 support notice dialog for stable add-on releases and a startup message for detecting Windows 11 are removed.
 * With event tracking for most events transferred to Event Tracker add-on, only events added by this add-on such as layout invalidated event will be tracked and logged, as well as removed the ability to track specific events and/or events coming from specific apps.
-* The ability to recognize additional dialogs is deprecated and will be removed in a future release as Windows and apps were updated to let NvDA detect dialogs properly.
+* The ability to recognize additional dialogs is deprecated and will be removed in a future release as Windows and apps were updated to let NVDA detect dialogs properly.
 * Mail: Removed suggestions sound playback functionality for at address suggestions.
 * Windows Search: Removed the Windows 10 search app module as it does not provide improved experience for braille users.
 
