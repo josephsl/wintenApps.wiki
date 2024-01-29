@@ -44,6 +44,11 @@ This section lists changes planned for future add-on releases. Items in this sec
 
 * NVDA 2024.1 is required due to massive internal changes including Python 3.11 upgrade that affect this add-on.
 
+## Version 24.02
+
+* Modern keyboard/voice typing (Windows 11): NVDA will announce voice typing alert regardless of UIA event registration setting (selective or global). As a result, the ability to announce "listening" when pressing Windows+H is deprecated and will be removed in a future add-on release.
+* Modern keyboard/suggested actions: NVDA will announce the top suggestion instead of all suggested actions.
+
 ## Version 24.01
 
 As of this release, Windows 10 support features are frozen.
