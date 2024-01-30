@@ -43,6 +43,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 This section lists changes planned for future add-on releases. Items in this section are not tied to specific releases and may or may not appear in stable add-on releases. See below sections for items included in past stable releases.
 
 * NVDA 2024.1 is required due to massive internal changes including Python 3.11 upgrade that affect this add-on.
+* Modern keyboard/voice typing (Windows 11): Removed the ability to announce "listening" when pressing Windows+H.
 
 ## Version 24.02
 
