@@ -10,7 +10,7 @@ For each Windows release, Windows App Essentials provides support for at least t
 
 ### Windows 10
 
-Also corresponds to Windows 10 App Essentials era. The add-on supports a given Windows 10 feature update for at least 12 months. Being the final feature update, Windows 10 Version 22H2 is supported until October 2025 (no support for extended security updates).
+Also corresponds to Windows 10 App Essentials era. The add-on supports a given Windows 10 feature update for at least 12 months. Windows 10 Version 22H2, the final feature update, is supported until October 2025 (no support for extended security updates).
 
 * Version 1507 (build 10240): September 2015-November 2016
 * Version 1511 (build 10586): December 2015-June 2017
@@ -47,7 +47,8 @@ This section lists changes planned for future add-on releases. Items in this sec
 
 ## Version 24.03
 
-* NVDA will present supported release above the current build instead of list of supported releases if trying to install the add-on on unsupported Windows releases.
+* NVDA will present the supported release above the current build instead of list of supported releases if trying to install the add-on on unsupported Windows releases.
+* Action center: Redesigned action center in Insider Preview build 26000 series can be navigated using mouse and/or touch interaction.
 * Modern keyboard/voice typing (Windows 11): NVDA will no longer announce "listening" when pressing Windows+H.
 
 ## Version 24.02
