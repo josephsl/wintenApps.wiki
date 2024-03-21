@@ -45,9 +45,15 @@ This section lists changes planned for future add-on releases. Items in this sec
 * Initial support for Windows 11 Version 24H2 (2024 Update) and Server 2025.
 * Windows 11: Requires Version 23H2 or later.
 * NVDA 2024.1 is required due to massive internal changes including Python 3.11 upgrade that affect this add-on.
+* Removed the ability to detect additional UIA dialogs.
+
+## Version 24.04
+
+* Modern keyboard: In Windows 11, NVDA will announce the top hardware keyboard input suggestion instead of announcing suggestions as they change.
 
 ## Version 24.03
 
+* NVDA 2023.3.4 or later is required due to security fixes.
 * NVDA will present the supported release above the current build instead of list of supported releases if trying to install the add-on on unsupported Windows releases.
 * Action center: Redesigned action center in Insider Preview build 26000 series can be navigated using mouse and/or touch interaction.
 * Modern keyboard/voice typing (Windows 11): NVDA will no longer announce "listening" when pressing Windows+H.
