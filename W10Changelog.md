@@ -50,10 +50,10 @@ This section lists changes planned for future add-on releases. Items in this sec
 ## Version 24.04
 
 * Support for 32-bit Windows 10 systems is deprecated.
-* Download links for add-on releases are no longer included in add-on documentation. You can downoad the add-on from NV Access add-on store.
+* Download links for add-on releases are no longer included in add-on documentation. You can download the add-on from NV Access add-on store.
 * Removed Calculator app module again.
 * Modern keyboard: Restructured Windows 11 modern keyboard support with changes and fixes, including announcing the top hardware keyboard input suggestion instead of announcing suggestions as they change and reporting visible IME candidates when modern IME window opens.
-* Settings: The ability to announce Windows Update status for individual updates in Windows 11 is deprecated and will be removed in a future add-on release (used if UIA selective event registration is active and focus movesto updates list).
+* Settings: The ability to announce Windows Update status for individual updates in Windows 11 is deprecated and will be removed in a future add-on release (applicable if UIA selective event registration is active and focus moves to updates list).
 
 ## Version 24.03
 
