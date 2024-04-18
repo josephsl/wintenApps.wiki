@@ -48,12 +48,12 @@ This section lists changes planned for future add-on releases. Items in this sec
 * Windows 11: Requires Version 23H2 or later.
 * Various features and fixes that were included with the add-on are now part of NVDA. These include mouse and touch interaction in Windows 11 24H2 quick settings interface and announcing top suggestions in Windows 11 Suggested Actions, hardware keyboard input, and the modern IME interface.
 * Windows 10: 32-bit systems are no longer supported.
-* Settings: Removed the ability to announce Windows Update status for individual updates in Windows 11 if selective UIA event registration is active and focus moves to updates list. Object navigation can be used to announce update status for individual updates.
 
 ## Version 24.05
 
 * NVDA 2024.1 is required due to massive internal changes including Python 3.11 upgrade that affect this add-on.
 * Removed the ability to detect additional UIA dialogs as it is resolved in NVDA 2024.1.
+* Settings: Removed the ability to announce Windows Update status for individual updates in Windows 11 if selective UIA event registration is active and focus moves to updates list. Object navigation can be used to announce update status for individual updates.
 
 ## Version 24.04
 
