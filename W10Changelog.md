@@ -53,7 +53,7 @@ This section lists changes planned for future add-on releases. Items in this sec
 
 * NVDA 2024.1 is required due to massive internal changes including Python 3.11 upgrade that affect this add-on.
 * Removed the ability to detect additional UIA dialogs as it is resolved in NVDA 2024.1.
-* Settings: Removed the ability to announce Windows Update status for individual updates in Windows 11 if selective UIA event registration is active and focus moves to updates list. Object navigation can be used to announce update status for individual updates.
+* Settings: Removed the ability to announce Windows Update status for individual updates in Windows 11 if selective UIA event registration is active and focus moves to updates list. Object navigation can be used to navigate to and obtain update status for individual updates.
 
 ## Version 24.04
 
