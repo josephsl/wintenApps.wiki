@@ -49,6 +49,11 @@ This section lists changes planned for future add-on releases. Items in this sec
 * Windows 11: Requires Version 23H2 or later.
 * Various features and fixes that were included with the add-on are now part of NVDA. These include mouse and touch interaction in Windows 11 24H2 quick settings interface and announcing top suggestions in Windows 11 Suggested Actions, hardware keyboard input, and the modern IME interface.
 
+## Version 24.06
+
+* Add-on beta channel is deprecated to simplify add-on development releases.
+* Modern keyboard: Several Windows 11 emoji panel fixes, including NVDA no longer moving focus to somewhere else when opening different parts of the emoji panel, no longer announcing "clipboard history" twice when navigating through categories, and speech no longer getting cut off when reviewing kaomojis and symbols.
+
 ## Version 24.05
 
 * NVDA 2024.1 is required due to massive internal changes including Python 3.11 upgrade that affect this add-on.
