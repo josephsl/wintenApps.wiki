@@ -45,9 +45,9 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 This section lists changes planned for future add-on releases. Items in this section are not tied to specific releases and may or may not appear in stable add-on releases. See below sections for items included in past stable releases.
 
 * NVDA 2024.2 or later is required.
+* Windows 10: 32-bit systems are no longer supported.
 * Windows 11: Requires Version 23H2 or later.
 * Various features and fixes that were included with the add-on are now part of NVDA. These include mouse and touch interaction in Windows 11 24H2 quick settings interface and announcing top suggestions in Windows 11 Suggested Actions, hardware keyboard input, and the modern IME interface.
-* Windows 10: 32-bit systems are no longer supported.
 
 ## Version 24.05
 
