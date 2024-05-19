@@ -55,6 +55,7 @@ This section lists changes planned for future add-on releases. Items in this sec
 
 * Add-on beta channel is deprecated to simplify add-on development releases.
 * Modern keyboard: Several Windows 11 emoji panel fixes, including NVDA no longer moving focus to somewhere else when opening different parts of the emoji panel, no longer announcing "clipboard history" twice when navigating through categories, and speech no longer getting cut off when reviewing kaomojis and symbols.
+* Settings: In Windows 10, NVDA will announce Windows Update live region changes regardless of appearance of action buttons such as restarting the computer. This wil result in speech getting interrupted whenever live region changes occur.
 
 ## Version 24.05
 
