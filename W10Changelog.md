@@ -35,7 +35,7 @@ Renamed from Windows 10 App Essentials in 2021 with the "10" dropped from add-on
 
 * Version 21H2 (build 22000): October 2021-July 2023
 * Version 22H2 (build 22621): July 2022-August 2024
-* Version 23H2 (build 22631): July 2023-October 2025
+* Version 23H2 (build 22631): July 2023-September 2025
 * Version 24H2 and Windows Server 2025 (build 26100): April 2024-present
 
 For each add-on version entry, minor versions (such as 18.06.1) are included under major release (18.06, for example).
