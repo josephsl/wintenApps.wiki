@@ -114,13 +114,13 @@ As of this release, Windows 10 support features are frozen.
 * Removed support for automatic add-on updates feature from Add-on Updater add-on with its impending end of life.
 * Changed add-on home page shown on add-on store from community add-ons (addons.nvda-project.org) website to GitHub (github.com/josephsl/wintenapps) repository.
 
-## Version 23.09 (from Cortana to Copilot)
+## Version 23.09 (From Cortana to Copilot)
 
 * Removed app module for Cortana.
 * Cortana:  Deprecated and replaced by Windows Copilot with the interface powered by Microsoft Edge. As a result, textual responses from Cortana will no longer be announced.
 * Modern keyboard/Voice Access (Windows 11 22H2 and later): When "correct that" voice command is issued, NVDA will announce appearance of dictation suggestions instead of just announcing the selected text.
 
-## Version 23.08 (scaling up and down)
+## Version 23.08 (Scaling up and down)
 
 * Windows 11: Requires Version 22H2 or later.
 * Removed app modules for CSRSS and MSN Weather.
