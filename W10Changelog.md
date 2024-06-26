@@ -46,7 +46,9 @@ This section lists changes planned for future add-on releases. Items in this sec
 
 * NVDA 2024.3 or later is required.
 * Various features and fixes that were included with the add-on are now part of NVDA, all of them fixes for Windows 11 emoji panel support. These include NVDA no longer moving focus to somewhere else when opening different parts of the emoji panel, no longer announcing "clipboard history" twice when navigating through categories, and speech no longer getting cut off when reviewing kaomojis and symbols.
-* NVDA 2024.2 or later is required.
+
+## Version 24.09
+
 * Windows 10: 32-bit systems are no longer supported.
 * Windows 11: Requires Version 23H2 or later.
 
