@@ -49,7 +49,14 @@ This section lists changes planned for future add-on releases. Items in this sec
 * NVDA 2024.2 or later is required.
 * Windows 10: 32-bit systems are no longer supported.
 * Windows 11: Requires Version 23H2 or later.
+
+## Version 24.08 (Goodbye, 32-bit Windows 10)
+
+This is the last version to support 32-bit (x86) Windows 10 systems. Although it is possible to install future add-on releases on 32-bit Windows 10, support for this configuration will not be provided.
+
+* NVDA 2024.2 or later is required.
 * Various features and fixes that were included with the add-on are now part of NVDA. These include mouse and touch interaction in Windows 11 24H2 quick settings interface and announcing top suggestions in Windows 11 Suggested Actions, hardware keyboard input, and the modern IME interface.
+* Removed app module for Shell Host (Windows 11 24H2 action center/quick settings).
 
 ## Version 24.06
 
