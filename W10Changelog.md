@@ -47,6 +47,11 @@ This section lists changes planned for future add-on releases. Items in this sec
 * NVDA 2025.1 or later is required.
 * Removed app module for modern keyboard.
 * Modern keyboard: Removed Windows 11 clipboard history content announcements workaround as it is part of NVDA 2025.1.
+
+## Version 25.01 (Windows 10 end of support countdown)
+
+Starting from this release, only critical changes will be applied to Windows 10 support features.
+
 * NVDA 2024.4.1 or later is required.
 * Windows 10: Add-on dev channel releases no longer support Windows 10.
 * Reformatted add-on modules using Ruff to better align with NVDA coding standards.
